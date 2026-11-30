@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "as_of_date": "2026-11-29",
-  "match_rows": 1268377,
-  "player_rows": 43740,
+  "as_of_date": "2026-11-30",
+  "match_rows": 1268642,
+  "player_rows": 43859,
   "matches_by_source": {
     "sackmann": 1255705,
-    "valuebetennis": 12672
+    "valuebetennis": 12937
   },
   "latest_dates_by_source": {
     "sackmann": "2026-06-02",
@@ -13,35 +13,35 @@
   },
   "player_appearances_by_identity_status": {
     "archive_id": 2511410,
-    "crosswalk_verified": 21594,
-    "ambiguous_archive_mapping": 307,
-    "provider_only": 3443
+    "crosswalk_verified": 21859,
+    "ambiguous_archive_mapping": 313,
+    "provider_only": 3702
   },
   "quality_flags": {
     "not_ordinary_completed_match": 46723,
     "missing_surface": 188,
-    "missing_detailed_match_statistics": 12672,
-    "unresolved_archive_identity": 3209
+    "missing_detailed_match_statistics": 12937,
+    "unresolved_archive_identity": 3404
   },
-  "name_only_identity_candidate_rows": 601,
+  "name_only_identity_candidate_rows": 636,
   "source_row_accounting": {
     "sackmann": 1255712,
     "valuebetennis_already_linked": 247884,
-    "valuebetennis_unlinked": 229205
+    "valuebetennis_unlinked": 229548
   },
   "excluded_rows_by_reason": {
     "sackmann:invalid_identity_or_extra_cells": 7,
     "valuebetennis:unlinked_within_archive_window": 47596,
     "valuebetennis:missing_score": 95120,
-    "valuebetennis:incomplete_or_unsupported_set": 72251,
+    "valuebetennis:incomplete_or_unsupported_set": 72285,
     "valuebetennis:incomplete_or_unknown_match_format": 732,
-    "valuebetennis:terminal_or_unsupported_score": 784,
+    "valuebetennis:terminal_or_unsupported_score": 828,
     "valuebetennis:winner_score_disagreement": 39,
     "valuebetennis:invalid_player_or_winner_id": 7,
     "valuebetennis:sets_after_match_decided": 4
   },
   "inputs_sha256": {
-    "data/odds/atp_wta_match_odds.csv": "d8518c9ba65354fde66100985e431677e04eebcfe249fe70c6f71b93259d4bb0",
+    "data/odds/atp_wta_match_odds.csv": "fff7e46881ff2ef2ef9d8f3204a650272308d60af2ffe6b840415b1d31f7edea",
     "data/odds/linked_odds_sackmann.csv.gz": "b5b686e26271a8eaac34064bd5364556d1db11c7f1196703acdec190fc0dcfc9",
     "data/processed/supplements/ranking_fallbacks.csv.gz": "d3c3aa4a424f65cb912c33ab5ac9e0e225229e445a4353432280f1227dabcb58",
     "data/processed/supplements/player_profile_enrichment.csv.gz": "8a1964a1cecd99aa9c0fc2918d7e8dadc7b632fb2ed27e530f8dabb275b36875"
@@ -362,27 +362,27 @@
     },
     {
       "path": "matches/wta_2026.csv.gz",
-      "rows": 14668,
-      "bytes": 1846948,
-      "sha256": "f14d68ef9f9587d6fd44c9f463f7b7b719d1ae45ce10bb71da1d12e81c58c3d6"
+      "rows": 14759,
+      "bytes": 1853105,
+      "sha256": "7e1092686666ed5a1678df68e9bedebef117bfc794278c3eadf936bd3246d96a"
     },
     {
       "path": "matches/atp_2026.csv.gz",
-      "rows": 22146,
-      "bytes": 2780723,
-      "sha256": "17bceb4f0a52de8baa92778ea5d0ef7d9d5250797e8112aa6983aa9b7393e5bf"
+      "rows": 22320,
+      "bytes": 2791968,
+      "sha256": "faa5708fd7fdde9b5335646447641dd71d0d32fab40f1bfba50c8807108202a9"
     },
     {
       "path": "players.csv.gz",
-      "rows": 43740,
-      "bytes": 1094996,
-      "sha256": "68afb8c040b6cef230f009e2ef6b583667463d32ea1672e6584d50966dc9162e"
+      "rows": 43859,
+      "bytes": 1097317,
+      "sha256": "a520a42fcc1c23c008ecaf5a2c8cbe779d1f4a05b77c4173d3d43ad882ed80fc"
     },
     {
       "path": "player_identity_candidates.csv.gz",
-      "rows": 601,
-      "bytes": 19257,
-      "sha256": "3a32bbe70325c5d1c62abfe7dfc8c8f3e21c69f9edeb1a30c99ee212c1445b0b"
+      "rows": 636,
+      "bytes": 20507,
+      "sha256": "dd30bff2e062a73d2e0badb6a7152188cd7be15550bae5a43d43969d482ddc85"
     }
   ],
   "scope": "Post-2000 available singles results; not an exhaustive census. Archive dates are tournament starts. Recent results require a complete supported score, agreeing winner, and a 14-day archive-end buffer. Missing values are not imputed.",
