@@ -5,10 +5,10 @@
   "retrieved_at_utc": "2026-10-27T06:05:01.168439+00:00",
   "combined_file": "data/odds/atp_wta_match_odds.csv",
   "delimiter": ",",
-  "rows": 478395,
+  "rows": 478687,
   "rows_by_tour": {
-    "atp": 280260,
-    "wta": 198135
+    "atp": 280447,
+    "wta": 198240
   },
   "year_files": [
     {
@@ -48,11 +48,11 @@
     "2023": 89826,
     "2024": 79910,
     "2025": 80412,
-    "2026": 81138
+    "2026": 81430
   },
   "duplicate_match_ids_in_file": 0,
-  "combined_sha256": "673e9693310a99163156b8bcfd2034360af1904c0f855225b533ee8234ebe31e",
-  "combined_bytes": 68526485,
+  "combined_sha256": "bc699f50f50f1daae83d30f6f860e9d8ee4a4d2c00414298033742f33b8ad119",
+  "combined_bytes": 68567346,
   "last_full_history_backfill": {
     "checked_at_utc": "2026-10-27T11:35:01.168439+05:30",
     "source_years_checked": [
@@ -81,20 +81,20 @@
     "existing_rows_rewritten": 0,
     "policy": "Append unseen settled match IDs from all available seasons; never revise existing rows."
   },
-  "last_incremental_update_utc": "2026-12-06T17:15:17.362363+00:00",
+  "last_incremental_update_utc": "2026-12-07T21:58:52.763728+00:00",
   "last_incremental_window": {
-    "from": "2026-11-06",
-    "through": "2026-12-06",
-    "source_rows_checked": 84805,
+    "from": "2026-11-07",
+    "through": "2026-12-07",
+    "source_rows_checked": 85144,
     "source_year_sha256": {
-      "2026": "f7d230110394572ce61230c63775ec4d42d48d6c61bcefd6d5ddb4bfd3f8b033"
+      "2026": "da5284fde2d1fe30f405d07f9bc9e7148136903af5b5b97ea4ac7301100e59c9"
     },
     "source_years_not_yet_available": [],
-    "unsettled_rows_skipped": 2618,
-    "new_rows_appended": 56,
+    "unsettled_rows_skipped": 2605,
+    "new_rows_appended": 292,
     "new_rows_by_tour": {
-      "atp": 36,
-      "wta": 20
+      "atp": 187,
+      "wta": 105
     }
   }
 }
