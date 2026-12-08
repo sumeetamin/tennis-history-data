@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-07",
+  "as_of_date": "2026-12-08",
   "changed_fields": {
     "elo_diff": 2869,
     "odds_close_p2_decimal": 2641,
@@ -31,10 +31,10 @@
     "unique_ids": true
   },
   "corrected_rows": 4138,
-  "data_through": "2026-12-07",
+  "data_through": "2026-12-08",
   "date_range": [
     "2026-06-16",
-    "2026-12-07"
+    "2026-12-08"
   ],
   "excluded_reasons": {
     "incomplete_or_unsupported_set": 55,
@@ -44,7 +44,7 @@
   "excluded_records_sha256": "90df68d31a675f7d1ce22a8c33b62660c40952549be2576ffb6e2d1223977ce8",
   "history_corrected_rows": 2869,
   "inputs": {
-    "data/odds/atp_wta_match_odds.csv": "bc699f50f50f1daae83d30f6f860e9d8ee4a4d2c00414298033742f33b8ad119",
+    "data/odds/atp_wta_match_odds.csv": "2e9284583cba4b66a2f810517f3ad3d760fb1b592e1b0f724020c4db7efb210d",
     "data/odds/linked_odds_sackmann.csv.gz": "b5b686e26271a8eaac34064bd5364556d1db11c7f1196703acdec190fc0dcfc9",
     "data/source_files.json": "568295797704108fa2ed6e773a805d7019bd637b1e579893ef4f9f466a3195c4",
     "scripts/build_current_recent_snapshot.py": "804eb10873450367294282a277b39152ba1168dce8e8ce7214a70d28f1539447",
@@ -55,11 +55,11 @@
     "scripts/recent_odds_mapping.py": "3dfbbe3a9fe5b1c47f29e6eac4e183af0a78cf02291007202028d7f94cc5a1ea"
   },
   "new_rows_vs_archive": 0,
-  "published_archive_rows": 10218,
-  "rows": 10107,
+  "published_archive_rows": 10308,
+  "rows": 10197,
   "schema_version": 1,
   "scope": "Replaceable current-source reconstruction; immutable original rows remain in the legacy archive. Event dates and 28-day embargo are availability proxies, not verified result publication timestamps.",
-  "skipped_unverified_identity": 3892,
-  "snapshot_sha256": "526a921d54cd9e902234f098ef3d33d638072770781b660e308099bd5ad70bce",
-  "source_feature_archive_sha256": "92eec25ab5deda46f7ec5e8410f7d694bf63610e505fe58ddf0203a8abcfb616"
+  "skipped_unverified_identity": 4060,
+  "snapshot_sha256": "40bd5e37753ef8eb4dcd30b5853aa0892dac9fd767f86a9ae9ac8fbbea7c9671",
+  "source_feature_archive_sha256": "e7325c38057eff11261151240815916f14012e6159c11c761ba118c6529dfce9"
 }

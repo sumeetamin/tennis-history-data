@@ -1,30 +1,30 @@
 {
-  "rows_with_profile_data": 10218,
-  "recent_feature_rows": 10218,
+  "rows_with_profile_data": 10308,
+  "recent_feature_rows": 10308,
   "field_values": {
-    "age": 18583,
-    "height": 10251,
-    "hand": 20426,
-    "rows": 10218
+    "age": 18720,
+    "height": 10290,
+    "hand": 20605,
+    "rows": 10308
   },
   "field_values_by_tour": {
     "atp": {
-      "age": 11910,
-      "height": 8348,
-      "hand": 12584,
-      "rows": 6292
+      "age": 12012,
+      "height": 8384,
+      "hand": 12704,
+      "rows": 6352
     },
     "wta": {
-      "age": 6673,
-      "hand": 7842,
-      "height": 1903,
-      "rows": 3926
+      "age": 6708,
+      "hand": 7901,
+      "height": 1906,
+      "rows": 3956
     }
   },
   "height_is_historical": false,
   "age_basis": "Birth date plus exact Valuebetennis match date; rounded to one decimal year.",
-  "profile_supplement_sha256": "2e94bc6728df9619b35fa584e1feb6eda2e7fd5165c7c820f650f259ff262145",
-  "input_recent_features_sha256": "92eec25ab5deda46f7ec5e8410f7d694bf63610e505fe58ddf0203a8abcfb616",
+  "profile_supplement_sha256": "39e3c98164f8ba2f14f78a2ed87e74773f237e7415f9312bec55a60753ea3624",
+  "input_recent_features_sha256": "e7325c38057eff11261151240815916f14012e6159c11c761ba118c6529dfce9",
   "input_database_sha256": "455a3b639fa3905a0f2c7dae09188d782b3514410552acf685a380341002aad2",
   "input_wikidata_profile_supplement_sha256": "8a1964a1cecd99aa9c0fc2918d7e8dadc7b632fb2ed27e530f8dabb275b36875",
   "supplement_file": "data/odds/recent_player_profiles.csv.gz",
