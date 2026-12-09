@@ -15,7 +15,7 @@ The user-submitted data is found only in the '1st', '2nd', and 'Notes' columns o
 **If you have any interest in working with the raw, shot-by-shot data, I strongly encourage you to contribute to the project by charting a match (or twenty) yourself. Not only is it a nice way to give back to the project and help it grow, it is also the best way to learn exactly what you can find in the data.**
 
 Here's a guide to help you get started charting your first match:
-http://www.tennisabstract.com/blog/2015/09/23/the-match-charting-project-quick-start-guide/
+http://www.tennisabstract.com/blog/2015/09/23/the-match-charting-project-quick-start-guide/ 
 
 Whether you intend to start by charting matches or by jumping straight into the raw data, you'll want to take a look at the 'Instructions' tab of the MatchChart excel doc, which goes into detail regarding the charting notation.
 

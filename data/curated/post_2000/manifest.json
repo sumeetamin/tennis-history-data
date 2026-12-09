@@ -1,47 +1,47 @@
 {
   "schema_version": 1,
-  "as_of_date": "2026-12-08",
-  "match_rows": 1269962,
-  "player_rows": 44091,
+  "as_of_date": "2026-12-09",
+  "match_rows": 1270090,
+  "player_rows": 44100,
   "matches_by_source": {
     "sackmann": 1255705,
-    "valuebetennis": 14257
+    "valuebetennis": 14385
   },
   "latest_dates_by_source": {
     "sackmann": "2026-06-02",
-    "valuebetennis": "2026-12-08"
+    "valuebetennis": "2026-12-09"
   },
   "player_appearances_by_identity_status": {
     "archive_id": 2511410,
-    "crosswalk_verified": 23663,
-    "ambiguous_archive_mapping": 340,
-    "provider_only": 4511
+    "crosswalk_verified": 23864,
+    "ambiguous_archive_mapping": 342,
+    "provider_only": 4564
   },
   "quality_flags": {
     "not_ordinary_completed_match": 46723,
     "missing_surface": 188,
-    "missing_detailed_match_statistics": 14257,
-    "unresolved_archive_identity": 4060
+    "missing_detailed_match_statistics": 14385,
+    "unresolved_archive_identity": 4107
   },
-  "name_only_identity_candidate_rows": 785,
+  "name_only_identity_candidate_rows": 799,
   "source_row_accounting": {
     "sackmann": 1255712,
     "valuebetennis_already_linked": 247884,
-    "valuebetennis_unlinked": 231109
+    "valuebetennis_unlinked": 231255
   },
   "excluded_rows_by_reason": {
     "sackmann:invalid_identity_or_extra_cells": 7,
     "valuebetennis:unlinked_within_archive_window": 47596,
     "valuebetennis:missing_score": 95120,
-    "valuebetennis:incomplete_or_unsupported_set": 72407,
+    "valuebetennis:incomplete_or_unsupported_set": 72419,
     "valuebetennis:incomplete_or_unknown_match_format": 732,
-    "valuebetennis:terminal_or_unsupported_score": 947,
+    "valuebetennis:terminal_or_unsupported_score": 953,
     "valuebetennis:winner_score_disagreement": 39,
     "valuebetennis:invalid_player_or_winner_id": 7,
     "valuebetennis:sets_after_match_decided": 4
   },
   "inputs_sha256": {
-    "data/odds/atp_wta_match_odds.csv": "2e9284583cba4b66a2f810517f3ad3d760fb1b592e1b0f724020c4db7efb210d",
+    "data/odds/atp_wta_match_odds.csv": "d17eca78b1039f4b6c5ff5b896a37fc489a280b1a40b187322f66dfdd1bd9b9e",
     "data/odds/linked_odds_sackmann.csv.gz": "b5b686e26271a8eaac34064bd5364556d1db11c7f1196703acdec190fc0dcfc9",
     "data/processed/supplements/ranking_fallbacks.csv.gz": "d3c3aa4a424f65cb912c33ab5ac9e0e225229e445a4353432280f1227dabcb58",
     "data/processed/supplements/player_profile_enrichment.csv.gz": "8a1964a1cecd99aa9c0fc2918d7e8dadc7b632fb2ed27e530f8dabb275b36875"
@@ -362,27 +362,27 @@
     },
     {
       "path": "matches/wta_2026.csv.gz",
-      "rows": 15173,
-      "bytes": 1883963,
-      "sha256": "3f3d41cc9b5701bc5b8b95857fefa65e0e96d470da28a30668912aa50aa94d95"
+      "rows": 15208,
+      "bytes": 1886728,
+      "sha256": "cec2b5d11bf7648b6c0e9779948fed013ddade8e6e3b7996f4e8259801a2474a"
     },
     {
       "path": "matches/atp_2026.csv.gz",
-      "rows": 23226,
-      "bytes": 2853495,
-      "sha256": "91724692b90c44e67ba2202d027d329b6ec585594afc61b14efc918762c060b0"
+      "rows": 23319,
+      "bytes": 2860326,
+      "sha256": "ae69c3822c7062aae9dca9b9a2301dc6cb8866866366715b0e757135037d1300"
     },
     {
       "path": "players.csv.gz",
-      "rows": 44091,
-      "bytes": 1102483,
-      "sha256": "25f0e89832b1811f9425420d7705c85dbc6c8760ba54b9005c225bae3ef36d3b"
+      "rows": 44100,
+      "bytes": 1102751,
+      "sha256": "d4e4bed075c5b9e700bf21ce8a57f4a1b8615d6ed588d06648714e9d985032fc"
     },
     {
       "path": "player_identity_candidates.csv.gz",
-      "rows": 785,
-      "bytes": 25879,
-      "sha256": "cabec2ba57ef0c54f32c3711fb449b3e2f65f22fb5921e0dabed427f69dcb069"
+      "rows": 799,
+      "bytes": 26448,
+      "sha256": "b389d8f9be9544b8af3aebead82e362961ba87d4efb78bacc95d1c7526a48743"
     }
   ],
   "scope": "Post-2000 available singles results; not an exhaustive census. Archive dates are tournament starts. Recent results require a complete supported score, agreeing winner, and a 14-day archive-end buffer. Missing values are not imputed.",

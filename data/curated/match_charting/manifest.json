@@ -10,10 +10,10 @@
       "duplicate_source_keys_collapsed": 1,
       "malformed_rows_recovered_from_match_id": 2,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 449,
       "output_path": "data/curated/match_charting/matches/atp_matches.csv.gz",
-      "output_sha256": "7f54c45350c0272dc95ae0fd3bda1a7af0a6b58b06f39ef093f18deb13802aee",
-      "published_rows_after_append": 7565,
+      "output_sha256": "342a49ef1e77f7f7dc620b7799254c885431301d99e8bb61b5485aa5138d7938",
+      "published_rows_after_append": 8014,
       "schema": [
         "match_id",
         "Player 1",
@@ -32,9 +32,9 @@
         "Charted by"
       ],
       "source_path": "charting-m-matches.csv",
-      "source_rows": 7566,
-      "source_sha256": "d8dce1ad8d12c04efa01da587441b54ece8e8100530660528312244f632efe80",
-      "usable_source_rows": 7565
+      "source_rows": 8014,
+      "source_sha256": "e711815f9c2b5c9f6aaea3251b899f6489fe4096002936e6a6a33d930153438a",
+      "usable_source_rows": 8013
     },
     "matches/wta_matches.csv.gz": {
       "changed_existing_keys_ignored": 12,
@@ -53,10 +53,10 @@
       "duplicate_source_keys_collapsed": 7,
       "malformed_rows_recovered_from_match_id": 19,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 161,
       "output_path": "data/curated/match_charting/matches/wta_matches.csv.gz",
-      "output_sha256": "165d00267438eb59ebc5ba545d237a011aec404364d02c5608aacedb3c82a4ff",
-      "published_rows_after_append": 4257,
+      "output_sha256": "0c341b2f0e412539b61c65c63f7ad5037ae4053a8d41d667287c69944904cc88",
+      "published_rows_after_append": 4418,
       "schema": [
         "match_id",
         "Player 1",
@@ -75,31 +75,31 @@
         "Charted by"
       ],
       "source_path": "charting-w-matches.csv",
-      "source_rows": 4264,
-      "source_sha256": "fba52fd6f6fa50190f79a38f366d8841b49bf76d5c4a598deb3e8d78a9796294",
-      "usable_source_rows": 4257
+      "source_rows": 4425,
+      "source_sha256": "ed3877f7c1991c4272344d6ef64839067e9dde3daa75b1758a72ea61e0ea0c7e",
+      "usable_source_rows": 4418
     },
     "stats/atp_KeyPointsReturn.csv.gz": {
-      "changed_existing_keys_ignored": 20,
+      "changed_existing_keys_ignored": 28,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|GPF",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|GPF",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|RTotal",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|RTotal",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Pete Sampras|GPF",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Pete Sampras|RTotal",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|BPO",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|GPF",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Goran Ivanisevic|GPF",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|DeuceR"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|BPO",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|BPO",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|GPF",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|GPF",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|DeuceR",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|DeuceR"
       ],
       "duplicate_source_keys_collapsed": 104,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3592,
       "output_path": "data/curated/match_charting/stats/atp_KeyPointsReturn.csv.gz",
-      "output_sha256": "ef202d285367c9b8b857445842090d86b60420e0e7d09648fa2c990e3d32351f",
-      "published_rows_after_append": 60360,
+      "output_sha256": "74da64c089061cdac970b373a010f49a972041d4603dc1df24a60832c305c5bc",
+      "published_rows_after_append": 63952,
       "schema": [
         "match_id",
         "player",
@@ -111,31 +111,31 @@
         "unforced"
       ],
       "source_path": "charting-m-stats-KeyPointsReturn.csv",
-      "source_rows": 60464,
-      "source_sha256": "817cebdd70f81a57b699cbd15a89313f1e76c7bfccae73e639a8dce101a5e697",
-      "usable_source_rows": 60360
+      "source_rows": 64048,
+      "source_sha256": "7feaf12e1106464826122b444bd05b4b0ade732ae29d41037af091831c93e409",
+      "usable_source_rows": 63944
     },
     "stats/atp_KeyPointsServe.csv.gz": {
-      "changed_existing_keys_ignored": 20,
+      "changed_existing_keys_ignored": 28,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|GP",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|GP",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|STotal",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|STotal",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|GP",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|STotal",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Goran Ivanisevic|BP",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|GP",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Goran Ivanisevic|GP",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|Deuce"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|BP",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|BP",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|GP",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|GP",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Deuce",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|Deuce"
       ],
       "duplicate_source_keys_collapsed": 104,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3592,
       "output_path": "data/curated/match_charting/stats/atp_KeyPointsServe.csv.gz",
-      "output_sha256": "c91c71a89a5231961d62068f37824ffdd6d70414aa024bda4980eee5aba93f20",
-      "published_rows_after_append": 60360,
+      "output_sha256": "ae6ca6ff61af34174ab91cc8b8a30e6e94a968a79d7a8ddef8cb888469eb0d9b",
+      "published_rows_after_append": 63952,
       "schema": [
         "match_id",
         "player",
@@ -151,12 +151,12 @@
         "dfs"
       ],
       "source_path": "charting-m-stats-KeyPointsServe.csv",
-      "source_rows": 60464,
-      "source_sha256": "a2cec9bfe6cb98545895ea100c4fd77900c8febfb9d34c6d63326999f5dcd8f0",
-      "usable_source_rows": 60360
+      "source_rows": 64048,
+      "source_sha256": "fc5b6a4ae20d1339ac77376c65ad2b9d4a1f0271f6642f013c3dab14dd8cc052",
+      "usable_source_rows": 63944
     },
     "stats/atp_NetPoints.csv.gz": {
-      "changed_existing_keys_ignored": 30,
+      "changed_existing_keys_ignored": 38,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|NetPoints",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Approach",
@@ -166,16 +166,16 @@
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|Approach",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|NetPointsRallies",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|ApproachRallies",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|NetPoints",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|Approach"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|NetPoints",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Approach"
       ],
       "duplicate_source_keys_collapsed": 104,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3527,
       "output_path": "data/curated/match_charting/stats/atp_NetPoints.csv.gz",
-      "output_sha256": "2f2deb06122be5651c188c43a42c1b5b26af74fbee970b2fff26626c588f292b",
-      "published_rows_after_append": 59292,
+      "output_sha256": "b69ec121d47fb1f02f9ad62316db52f36a8a0d7edca340519c2072e8e4e4713d",
+      "published_rows_after_append": 62819,
       "schema": [
         "match_id",
         "player",
@@ -190,12 +190,12 @@
         "total_shots"
       ],
       "source_path": "charting-m-stats-NetPoints.csv",
-      "source_rows": 59396,
-      "source_sha256": "239540c77767512921153a05d8e320450524b6a06976c5bf0d496268a2dee0e8",
-      "usable_source_rows": 59292
+      "source_rows": 62915,
+      "source_sha256": "a0c3a77723d52cefb234edeb228c998b1192c949aca803cd3dfb27582793ba03",
+      "usable_source_rows": 62811
     },
     "stats/atp_Overview.csv.gz": {
-      "changed_existing_keys_ignored": 46,
+      "changed_existing_keys_ignored": 52,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|Total",
@@ -205,16 +205,16 @@
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|2",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|3",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|3",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|Total",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Andre Agassi|Total"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Total",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|Total"
       ],
       "duplicate_source_keys_collapsed": 102,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3384,
       "output_path": "data/curated/match_charting/stats/atp_Overview.csv.gz",
-      "output_sha256": "4dfc4945f7397150adbfc11670761007059dea7907a06e9d6c016b18be739394",
-      "published_rows_after_append": 56748,
+      "output_sha256": "3ac5a25db76452abb27cacb7989973a764b8fc4c9dc9d868747e823a13e693b6",
+      "published_rows_after_append": 60132,
       "schema": [
         "match_id",
         "player",
@@ -238,29 +238,31 @@
         "unforced_bh"
       ],
       "source_path": "charting-m-stats-Overview.csv",
-      "source_rows": 56850,
-      "source_sha256": "9b08d763e1209dec276206998b96823731f0351ab9b86d25415a7e3dd313290c",
-      "usable_source_rows": 56748
+      "source_rows": 60226,
+      "source_sha256": "21f636a2510e62db3370fd29db12fe2d447d48740a59a0dd9bdb0a1be145094c",
+      "usable_source_rows": 60124
     },
     "stats/atp_Rally.csv.gz": {
-      "changed_existing_keys_ignored": 8,
+      "changed_existing_keys_ignored": 21,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Nick Kyrgios|Total",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|Andre Agassi|Total",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|Pete Sampras|Total",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|Goran Ivanisevic|Total",
-        "19920606-M-Roland_Garros-SF-Jim_Courier-Andre_Agassi|Jim Courier|Andre Agassi|Total",
-        "19910907-M-US_Open-SF-Jim_Courier-Jimmy_Connors|Jim Courier|Jimmy Connors|Total",
-        "19890609-M-Roland_Garros-SF-Michael_Chang-Andrei_Chesnokov|Michael Chang|Andrei Chesnokov|Total",
-        "19850907-M-US_Open-SF-Ivan_Lendl-Jimmy_Connors|Ivan Lendl|Jimmy Connors|Total"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|Total",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|1-3",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|4-6",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|7-9",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|10",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|1-3-1",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|4-6-1",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|7-9-1",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Mikhail Youzhny|10-1"
       ],
       "duplicate_source_keys_collapsed": 162,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 5755,
       "output_path": "data/curated/match_charting/stats/atp_Rally.csv.gz",
-      "output_sha256": "dc16db8d2098714030a9a8c3a53daa12b48dd0f3365898852f83279a1ca6eac9",
-      "published_rows_after_append": 96544,
+      "output_sha256": "c139756cff202e2d1e06f6221463d88619cbf1e51ec9c231d4216eca77b55db3",
+      "published_rows_after_append": 102299,
       "schema": [
         "match_id",
         "server",
@@ -277,12 +279,12 @@
         "pl2_unforced"
       ],
       "source_path": "charting-m-stats-Rally.csv",
-      "source_rows": 96706,
-      "source_sha256": "39fca5a5f930a7a3444d00533016baa764ec37ce43d0a06aa07b713f38d6b498",
-      "usable_source_rows": 96544
+      "source_rows": 102450,
+      "source_sha256": "fb953c0c3e559274db1fad991d07704c9f5a4785828c13e78ba5f2fe9ae134b3",
+      "usable_source_rows": 102288
     },
     "stats/atp_ReturnDepth.csv.gz": {
-      "changed_existing_keys_ignored": 138,
+      "changed_existing_keys_ignored": 171,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|v1st",
@@ -298,10 +300,10 @@
       "duplicate_source_keys_collapsed": 461,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 15982,
       "output_path": "data/curated/match_charting/stats/atp_ReturnDepth.csv.gz",
-      "output_sha256": "c390d59ae6eac72e54d63498d4dbf7ec2131cc0c6b7d4656a1ce154026f87e14",
-      "published_rows_after_append": 269541,
+      "output_sha256": "62db180c88ce87e794c758227dd7c9097ff12229259082074cf0174449389eee",
+      "published_rows_after_append": 285523,
       "schema": [
         "match_id",
         "player",
@@ -317,12 +319,12 @@
         "err_wide_deep"
       ],
       "source_path": "charting-m-stats-ReturnDepth.csv",
-      "source_rows": 270002,
-      "source_sha256": "2a014083db4ba0daaa56f8cc95c6c473058464f5396a8c4dc0c7a4070581132e",
-      "usable_source_rows": 269541
+      "source_rows": 285948,
+      "source_sha256": "b61558c2cd5b92d1e7adc007fc61337a081c578679308685d6e99b99b2cd7af0",
+      "usable_source_rows": 285487
     },
     "stats/atp_ReturnOutcomes.csv.gz": {
-      "changed_existing_keys_ignored": 154,
+      "changed_existing_keys_ignored": 194,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|v1st",
@@ -338,10 +340,10 @@
       "duplicate_source_keys_collapsed": 532,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 18650,
       "output_path": "data/curated/match_charting/stats/atp_ReturnOutcomes.csv.gz",
-      "output_sha256": "e62c7a41794da5958c41ecfb4d733082348a5e53966f660c3a00d43accb3da5c",
-      "published_rows_after_append": 309964,
+      "output_sha256": "07d3ac520086a26f2fd975de6ea450d40131768043a71f4df8e98812fd3f8d4f",
+      "published_rows_after_append": 328614,
       "schema": [
         "match_id",
         "player",
@@ -356,12 +358,12 @@
         "total_shots"
       ],
       "source_path": "charting-m-stats-ReturnOutcomes.csv",
-      "source_rows": 310496,
-      "source_sha256": "6573360d5629d4ccbe4fa35269f8090aca2797fdb895ed95695d9e9514d0f1ea",
-      "usable_source_rows": 309964
+      "source_rows": 329105,
+      "source_sha256": "c88e0aac43c3c1bf21b1781371bd7ce45ae43e92abaee191708da640c600939e",
+      "usable_source_rows": 328573
     },
     "stats/atp_ServeBasics.csv.gz": {
-      "changed_existing_keys_ignored": 31,
+      "changed_existing_keys_ignored": 37,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|1",
@@ -369,18 +371,18 @@
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|1",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|2",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|Total",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|1",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|2",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|Total"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Total",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|1",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|2",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|Total"
       ],
       "duplicate_source_keys_collapsed": 78,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 2694,
       "output_path": "data/curated/match_charting/stats/atp_ServeBasics.csv.gz",
-      "output_sha256": "08483518813d5f8219d55cd8f04a97c1e0d1d3f36a270ec759a5682aaeb47c26",
-      "published_rows_after_append": 45263,
+      "output_sha256": "8d4aa82c7123e700562427bfa79f6d67bd5650f18e855381bc49c7640dc11b74",
+      "published_rows_after_append": 47957,
       "schema": [
         "match_id",
         "player",
@@ -396,12 +398,12 @@
         "t"
       ],
       "source_path": "charting-m-stats-ServeBasics.csv",
-      "source_rows": 45341,
-      "source_sha256": "5336ad5a021b482c50529ccc78043518b3ce75ca011ef1562a27683c45fffb0d",
-      "usable_source_rows": 45263
+      "source_rows": 48029,
+      "source_sha256": "210d7a57e601f6ce6942b86ce27f77bafbefba6292efaa5642eab89c7d14afff",
+      "usable_source_rows": 47951
     },
     "stats/atp_ServeDirection.csv.gz": {
-      "changed_existing_keys_ignored": 31,
+      "changed_existing_keys_ignored": 37,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|1",
@@ -409,18 +411,18 @@
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|1",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|2",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|Total",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|1",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|2",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|Total"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Total",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|1",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|2",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|Total"
       ],
       "duplicate_source_keys_collapsed": 78,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 2694,
       "output_path": "data/curated/match_charting/stats/atp_ServeDirection.csv.gz",
-      "output_sha256": "5d927860a246ff799a09618830ca60485865d893b043fde9fd329bb6c6251f21",
-      "published_rows_after_append": 45263,
+      "output_sha256": "f6629d71d7de3243a0ba9d95353c5a5858a30f01c238b92dcf1e9bc844257484",
+      "published_rows_after_append": 47957,
       "schema": [
         "match_id",
         "player",
@@ -439,31 +441,31 @@
         "err_unknown"
       ],
       "source_path": "charting-m-stats-ServeDirection.csv",
-      "source_rows": 45341,
-      "source_sha256": "991a437b8af0d69176671e91f9c6c0429fc6060bc6fb0cb741d88ab071bc14fe",
-      "usable_source_rows": 45263
+      "source_rows": 48029,
+      "source_sha256": "fd8083a2bc843997c0a79a2384fb74990c532405d3c74a968f15aefabb13d5a3",
+      "usable_source_rows": 47951
     },
     "stats/atp_ServeInfluence.csv.gz": {
-      "changed_existing_keys_ignored": 18,
+      "changed_existing_keys_ignored": 22,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|2",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|1",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|2",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|1",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|2",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|1",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Mikhail Youzhny|2",
         "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|1",
         "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|2",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|2",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|1",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|2",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Goran Ivanisevic|1",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Goran Ivanisevic|2"
+        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|2"
       ],
       "duplicate_source_keys_collapsed": 52,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 1796,
       "output_path": "data/curated/match_charting/stats/atp_ServeInfluence.csv.gz",
-      "output_sha256": "13e138ed4243d733740ad2171a633eea5875c61ef7917dba32e6599ce20ac654",
-      "published_rows_after_append": 30183,
+      "output_sha256": "c057673d1f7cb4372f06cddf7f88796b0c6e43c02f35467c954c46a29ac93c7e",
+      "published_rows_after_append": 31979,
       "schema": [
         "match_id",
         "player",
@@ -481,12 +483,12 @@
         "won_10+"
       ],
       "source_path": "charting-m-stats-ServeInfluence.csv",
-      "source_rows": 30235,
-      "source_sha256": "abeabf1751d6fb89656d68603c936515d15095929bdcca2adfc0b89788f09b57",
-      "usable_source_rows": 30183
+      "source_rows": 32027,
+      "source_sha256": "3ae73a96dad32f08fde0bb704be41acc09c36a2e4deb1c9ae4084b38cefd9b0e",
+      "usable_source_rows": 31975
     },
     "stats/atp_ShotDirOutcomes.csv.gz": {
-      "changed_existing_keys_ignored": 77,
+      "changed_existing_keys_ignored": 99,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|F-XC",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|F-DTM",
@@ -502,10 +504,10 @@
       "duplicate_source_keys_collapsed": 304,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 10426,
       "output_path": "data/curated/match_charting/stats/atp_ShotDirOutcomes.csv.gz",
-      "output_sha256": "d65a9039cdb5da420ffbb1c2820d492b0938946c73ada3bf3afb736eb0cd2f61",
-      "published_rows_after_append": 174383,
+      "output_sha256": "e1a910d4795085cf92180e79e763e4c41585c8000dfa06d72b0f1a9fdd359635",
+      "published_rows_after_append": 184809,
       "schema": [
         "match_id",
         "player",
@@ -519,12 +521,12 @@
         "shots_in_pts_lost"
       ],
       "source_path": "charting-m-stats-ShotDirOutcomes.csv",
-      "source_rows": 174687,
-      "source_sha256": "46f1862bc3f77af62a58e4250f05bb86469e9c59ecfd0f0174fe669a4e84b4f8",
-      "usable_source_rows": 174383
+      "source_rows": 185091,
+      "source_sha256": "13177ee88e8600b59b6fc91daa6e449f0e2fcbc1c930854738172e5afa97d949",
+      "usable_source_rows": 184787
     },
     "stats/atp_ShotDirection.csv.gz": {
-      "changed_existing_keys_ignored": 38,
+      "changed_existing_keys_ignored": 46,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|F",
@@ -534,16 +536,16 @@
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|F",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|B",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|S",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|Total",
-        "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic|Andre Agassi|F"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|Total",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|F"
       ],
       "duplicate_source_keys_collapsed": 104,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3573,
       "output_path": "data/curated/match_charting/stats/atp_ShotDirection.csv.gz",
-      "output_sha256": "8c0ad26ad05808398e801eb6140dfd35a32cea98011e6edd4efe7adfa5749af0",
-      "published_rows_after_append": 59893,
+      "output_sha256": "0774ff3aecf6afc98090546370854eceb0302682e3a1f02b7520f68fefb1fb39",
+      "published_rows_after_append": 63466,
       "schema": [
         "match_id",
         "player",
@@ -555,12 +557,12 @@
         "inside_in"
       ],
       "source_path": "charting-m-stats-ShotDirection.csv",
-      "source_rows": 59997,
-      "source_sha256": "9934dffead433d3853b65ff65eda41017bb80623f2a890238a93209e43397043",
-      "usable_source_rows": 59893
+      "source_rows": 63562,
+      "source_sha256": "54eac150be7b486159cc1905072f054e1f16866cc2332ca80a3e002f68fd7ead",
+      "usable_source_rows": 63458
     },
     "stats/atp_ShotTypes.csv.gz": {
-      "changed_existing_keys_ignored": 161,
+      "changed_existing_keys_ignored": 196,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Total",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|Fside",
@@ -576,10 +578,10 @@
       "duplicate_source_keys_collapsed": 610,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 20847,
       "output_path": "data/curated/match_charting/stats/atp_ShotTypes.csv.gz",
-      "output_sha256": "02f21e7285a74a8f0f7821d3702d5f4f49041ea527536c2de8595b5e6c653585",
-      "published_rows_after_append": 351774,
+      "output_sha256": "a7fe67a16ac3e6adfe7e621cc5c811bcc1eb9977fa6ef92bd222c618e2f551ac",
+      "published_rows_after_append": 372621,
       "schema": [
         "match_id",
         "player",
@@ -594,12 +596,12 @@
         "shots_in_pts_lost"
       ],
       "source_path": "charting-m-stats-ShotTypes.csv",
-      "source_rows": 352384,
-      "source_sha256": "683dfe27907e61388bda8400b33fa42a23ed030b3399775bc1b787ab69e1d47b",
-      "usable_source_rows": 351774
+      "source_rows": 373191,
+      "source_sha256": "1fafb825629c9d6a26be0b9a1fe407798835b17ecaa1a164a2005a58f0161283",
+      "usable_source_rows": 372581
     },
     "stats/atp_SnV.csv.gz": {
-      "changed_existing_keys_ignored": 33,
+      "changed_existing_keys_ignored": 37,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|SnV",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|SnV1st",
@@ -607,18 +609,18 @@
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|nonSnV",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|nonSnV1st",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Nick Kyrgios|nonSnV2nd",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|SnV",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|SnV1st",
-        "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi|Pete Sampras|SnV2nd",
-        "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras|Jim Courier|nonSnV"
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|SnV",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|nonSnV",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|nonSnV1st",
+        "20070303-M-Dubai-F-Roger_Federer-Mikhail_Youzhny|Roger Federer|nonSnV2nd"
       ],
       "duplicate_source_keys_collapsed": 111,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3173,
       "output_path": "data/curated/match_charting/stats/atp_SnV.csv.gz",
-      "output_sha256": "00bf8e56a24b9b054b8979a080ae34150fb6371635b8db5119c08b1a0001739d",
-      "published_rows_after_append": 51189,
+      "output_sha256": "1aab2b343fea0c6b3ec621c1cd979151ad94dcad2ef01def92f3c76e6bb4ee83",
+      "published_rows_after_append": 54362,
       "schema": [
         "match_id",
         "player",
@@ -636,12 +638,12 @@
         "total_shots"
       ],
       "source_path": "charting-m-stats-SnV.csv",
-      "source_rows": 51300,
-      "source_sha256": "015b46349823b1af14b75c54c5001b940bd1bb5db7e02031ede106a781d89fe3",
-      "usable_source_rows": 51189
+      "source_rows": 54467,
+      "source_sha256": "31f9a83c8bcf9b2119a0fb864f446cc831eede3f3f6b30de27d3db9ddeeb2538",
+      "usable_source_rows": 54356
     },
     "stats/atp_SvBreakSplit.csv.gz": {
-      "changed_existing_keys_ignored": 84,
+      "changed_existing_keys_ignored": 104,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|d",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|a",
@@ -657,10 +659,10 @@
       "duplicate_source_keys_collapsed": 280,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 9774,
       "output_path": "data/curated/match_charting/stats/atp_SvBreakSplit.csv.gz",
-      "output_sha256": "258c8d4be3d471c863c1b58a2a88de9faea0465ba79a1322ba29de7681b86bc3",
-      "published_rows_after_append": 164591,
+      "output_sha256": "6007ae6b7d8a4dd371777c8d88a3047814430a3da6eba0b25b01316de5834ada",
+      "published_rows_after_append": 174365,
       "schema": [
         "match_id",
         "player",
@@ -679,12 +681,12 @@
         "second_won_lte_3_shots"
       ],
       "source_path": "charting-m-stats-SvBreakSplit.csv",
-      "source_rows": 164871,
-      "source_sha256": "293d8495765885892e05a1aebc6ce25273b53bfe709f014fc09c32babf65646a",
-      "usable_source_rows": 164591
+      "source_rows": 174623,
+      "source_sha256": "8d68f687b961a706f5faa82f832abb0125310923294fe97c73279e8fe0a6dda6",
+      "usable_source_rows": 174343
     },
     "stats/atp_SvBreakTotal.csv.gz": {
-      "changed_existing_keys_ignored": 84,
+      "changed_existing_keys_ignored": 104,
       "changed_key_samples": [
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|d",
         "20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios|Hubert Hurkacz|a",
@@ -700,10 +702,10 @@
       "duplicate_source_keys_collapsed": 280,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 9774,
       "output_path": "data/curated/match_charting/stats/atp_SvBreakTotal.csv.gz",
-      "output_sha256": "999f6545418cdbe78c5feb66a492ed1dd6d36e4e6ec853aebad3f1ca8f60ea30",
-      "published_rows_after_append": 164591,
+      "output_sha256": "360dc85687f93424e985eb1af2564fd2fff92f8357f1a2e1fbb933d7d2f9d257",
+      "published_rows_after_append": 174365,
       "schema": [
         "match_id",
         "player",
@@ -718,9 +720,9 @@
         "dfs"
       ],
       "source_path": "charting-m-stats-SvBreakTotal.csv",
-      "source_rows": 164871,
-      "source_sha256": "298ff58e2259194ba19f0f8ebb75c6295a2887f6c6c1f7989f720a2ccb04516b",
-      "usable_source_rows": 164591
+      "source_rows": 174623,
+      "source_sha256": "5e23a240e3cf5d12ddee1e35d0c300540f0eee1529ce8b0dd8e812de93f1b189",
+      "usable_source_rows": 174343
     },
     "stats/wta_KeyPointsReturn.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -728,10 +730,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 1288,
       "output_path": "data/curated/match_charting/stats/wta_KeyPointsReturn.csv.gz",
-      "output_sha256": "6acfea565196f56ce6da277187b16c9ae6e0de48117bfb721e7eb9143c62de51",
-      "published_rows_after_append": 34038,
+      "output_sha256": "41df4aa66faaeb5df9c6af001f8a644308c4c4df57f648f5a2b58f6fa88a91af",
+      "published_rows_after_append": 35326,
       "schema": [
         "match_id",
         "player",
@@ -743,9 +745,9 @@
         "unforced"
       ],
       "source_path": "charting-w-stats-KeyPointsReturn.csv",
-      "source_rows": 34038,
-      "source_sha256": "12658e344f9a0ebdbe0b6b0e07cee025275a795472371524efc460d41042cf95",
-      "usable_source_rows": 34038
+      "source_rows": 35326,
+      "source_sha256": "033f60c6d682dd0c8de1611269368279c1ba78acc2674d9c21188d9a8ba20f0c",
+      "usable_source_rows": 35326
     },
     "stats/wta_KeyPointsServe.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -753,10 +755,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 1288,
       "output_path": "data/curated/match_charting/stats/wta_KeyPointsServe.csv.gz",
-      "output_sha256": "18f5eece74380d8f90bc968e27974615e73376e7cd2252461168f70f62392974",
-      "published_rows_after_append": 34040,
+      "output_sha256": "bd88e2a26cadd2c2e1711f59ed20625b3708d14a34f00b4e4aceceeff210a02e",
+      "published_rows_after_append": 35328,
       "schema": [
         "match_id",
         "player",
@@ -772,9 +774,9 @@
         "dfs"
       ],
       "source_path": "charting-w-stats-KeyPointsServe.csv",
-      "source_rows": 34040,
-      "source_sha256": "7863802da20849ded1ac84b60f046cc3e24521f5f0396da06b78995b890d5edc",
-      "usable_source_rows": 34040
+      "source_rows": 35328,
+      "source_sha256": "99e57b79748647c060fbfd73ce14676484d578fcbf1f0a3893d3ed76e4e72825",
+      "usable_source_rows": 35328
     },
     "stats/wta_NetPoints.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -782,10 +784,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 1258,
       "output_path": "data/curated/match_charting/stats/wta_NetPoints.csv.gz",
-      "output_sha256": "9db471e65c797a391f9e481e5eb8049103aa4039c9ece73b9fff194182426715",
-      "published_rows_after_append": 32537,
+      "output_sha256": "6e8279f8e832b5827c75002765129460ef568d97176d0a1beb7e00ff5757b6b5",
+      "published_rows_after_append": 33795,
       "schema": [
         "match_id",
         "player",
@@ -800,9 +802,9 @@
         "total_shots"
       ],
       "source_path": "charting-w-stats-NetPoints.csv",
-      "source_rows": 32537,
-      "source_sha256": "f0ffcc786a468605fb543cfb29deb63e31f84f2395e52449bd5f2f844084629a",
-      "usable_source_rows": 32537
+      "source_rows": 33795,
+      "source_sha256": "92f2f5e2affcc1bd4123099c64622b459646388e5e606aa98b88d37648a3daa3",
+      "usable_source_rows": 33795
     },
     "stats/wta_Overview.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -810,10 +812,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 1054,
       "output_path": "data/curated/match_charting/stats/wta_Overview.csv.gz",
-      "output_sha256": "a34fc18f60f0ff0f2a974093cbacf0432d7e115964b49aa287675698e6df014d",
-      "published_rows_after_append": 28014,
+      "output_sha256": "f5dc456ffdbcadba7a696b846a8be894ba90419e7574d0fad2bee25d0c48aa10",
+      "published_rows_after_append": 29068,
       "schema": [
         "match_id",
         "player",
@@ -837,9 +839,9 @@
         "unforced_bh"
       ],
       "source_path": "charting-w-stats-Overview.csv",
-      "source_rows": 28014,
-      "source_sha256": "cfc797ca85d7e056a86b05e192fcc7b5530f723cf225b97742927af8fd48835f",
-      "usable_source_rows": 28014
+      "source_rows": 29068,
+      "source_sha256": "60c3f6e95a3000188f6f7052a1f2be2699bdf84ed378eec9543871a1e43e2f9e",
+      "usable_source_rows": 29068
     },
     "stats/wta_Rally.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -847,10 +849,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 2070,
       "output_path": "data/curated/match_charting/stats/wta_Rally.csv.gz",
-      "output_sha256": "076fe5a0fe39a7ef6ffb332471090500ba0183f1ad3bbe604167bfb18b9bf093",
-      "published_rows_after_append": 54682,
+      "output_sha256": "8ebada104287fadfd6206ea9ca5115ae278e93df143f3a052a4de8177eeac7d9",
+      "published_rows_after_append": 56752,
       "schema": [
         "match_id",
         "server",
@@ -867,9 +869,9 @@
         "pl2_unforced"
       ],
       "source_path": "charting-w-stats-Rally.csv",
-      "source_rows": 54682,
-      "source_sha256": "85d04499b6b02821f22ba8c68acca78db44b97d50f49c2df9ec9381bb1a05500",
-      "usable_source_rows": 54682
+      "source_rows": 56752,
+      "source_sha256": "3c2635a5c0222d052e70b3d83bcae6e95054000db7795ed93436295870eb27dc",
+      "usable_source_rows": 56752
     },
     "stats/wta_ReturnDepth.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -877,10 +879,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 5752,
       "output_path": "data/curated/match_charting/stats/wta_ReturnDepth.csv.gz",
-      "output_sha256": "ab41b0161a91dda12c4a09963d006a0ebb37907cbbc257da473c7450db623935",
-      "published_rows_after_append": 151813,
+      "output_sha256": "4218220fb39d177797f3ff5dfdae51d50c4fab94debad12e37d762df9bc091e1",
+      "published_rows_after_append": 157565,
       "schema": [
         "match_id",
         "player",
@@ -896,9 +898,9 @@
         "err_wide_deep"
       ],
       "source_path": "charting-w-stats-ReturnDepth.csv",
-      "source_rows": 151813,
-      "source_sha256": "d699dca063b62e36b008e211737ab8016d6372b6ff9d23baa7112e46d3d89ca0",
-      "usable_source_rows": 151813
+      "source_rows": 157565,
+      "source_sha256": "9d5aa9b930b8b6f85766ac8e6a800617b7824a4825863efaa8c1627644e63593",
+      "usable_source_rows": 157565
     },
     "stats/wta_ReturnOutcomes.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -906,10 +908,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 6712,
       "output_path": "data/curated/match_charting/stats/wta_ReturnOutcomes.csv.gz",
-      "output_sha256": "1577df23db26d481954a64a0be910422eeadca85db98dafab7088fc505115f2d",
-      "published_rows_after_append": 176894,
+      "output_sha256": "b17210cec238ff6d876ebc8d821ee54e8e4ee6cfbb8d0a9dd9cf443bd90f0c0c",
+      "published_rows_after_append": 183606,
       "schema": [
         "match_id",
         "player",
@@ -924,9 +926,9 @@
         "total_shots"
       ],
       "source_path": "charting-w-stats-ReturnOutcomes.csv",
-      "source_rows": 176894,
-      "source_sha256": "7d89a8c68d902bc0beab158c9427fc7573a7571ce9e2839ce5a678662a460381",
-      "usable_source_rows": 176894
+      "source_rows": 183606,
+      "source_sha256": "18d84b79f91ec216eb9c3f9dfb887cdcc7a4139743ba2f54d63394cd832e37aa",
+      "usable_source_rows": 183606
     },
     "stats/wta_ServeBasics.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -934,10 +936,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 966,
       "output_path": "data/curated/match_charting/stats/wta_ServeBasics.csv.gz",
-      "output_sha256": "55e9867d2875adb9e012aa4e8a97b83e490ac0ebeeb06b791ec1c65451920ae6",
-      "published_rows_after_append": 25536,
+      "output_sha256": "b3f69a783a1eb0ef99f7d166d56247de62429f8a34f0bb3c0019858baa36ec1d",
+      "published_rows_after_append": 26502,
       "schema": [
         "match_id",
         "player",
@@ -953,9 +955,9 @@
         "t"
       ],
       "source_path": "charting-w-stats-ServeBasics.csv",
-      "source_rows": 25536,
-      "source_sha256": "f991e14be47cfb9113b0c7262b775df287e1e78cb10a07ec727ca7bb2ed66c9b",
-      "usable_source_rows": 25536
+      "source_rows": 26502,
+      "source_sha256": "80a0be51e9b98c6fdcbc979ceb39c3e537447bc2c5bdbc6f109775633ad1bd1b",
+      "usable_source_rows": 26502
     },
     "stats/wta_ServeDirection.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -963,10 +965,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 966,
       "output_path": "data/curated/match_charting/stats/wta_ServeDirection.csv.gz",
-      "output_sha256": "ef3a648e793ba86b1460ede305182473e122030847109b6a762ea1ceef3f35b1",
-      "published_rows_after_append": 25536,
+      "output_sha256": "d11a7e30c6de9636ec876fea1cc54dadf2f53f488f5b011a8d7ae82d7fada80c",
+      "published_rows_after_append": 26502,
       "schema": [
         "match_id",
         "player",
@@ -985,9 +987,9 @@
         "err_unknown"
       ],
       "source_path": "charting-w-stats-ServeDirection.csv",
-      "source_rows": 25536,
-      "source_sha256": "3c2e4cd6988dbfb23ce84c460f22c3290565d9fe7d9907285d0ad5e7dcf665fb",
-      "usable_source_rows": 25536
+      "source_rows": 26502,
+      "source_sha256": "e9a31acc04ad8b7dbb0cfe56b39e6b3e088dc8b12d00a0184536089f21b04d37",
+      "usable_source_rows": 26502
     },
     "stats/wta_ServeInfluence.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -995,10 +997,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 644,
       "output_path": "data/curated/match_charting/stats/wta_ServeInfluence.csv.gz",
-      "output_sha256": "5932ef7b02c30839ac202c23851e36ca4dcd42d842b7ce94ae0d4587e5c07afb",
-      "published_rows_after_append": 17024,
+      "output_sha256": "4c72de40ad06b9a64b0620db2f2c0fbd6e5914b9d7d79cde95757a180c317b40",
+      "published_rows_after_append": 17668,
       "schema": [
         "match_id",
         "player",
@@ -1016,9 +1018,9 @@
         "won_10+"
       ],
       "source_path": "charting-w-stats-ServeInfluence.csv",
-      "source_rows": 17024,
-      "source_sha256": "ffc4e2af983fde0fbf80e6ccebf7df14a1e8903928c7d6ce0486d5bef03d37d9",
-      "usable_source_rows": 17024
+      "source_rows": 17668,
+      "source_sha256": "e047fcd91e3c899c7994d6796dfb5d16359ec4e7ea7428e41901b3936b905e5f",
+      "usable_source_rows": 17668
     },
     "stats/wta_ShotDirOutcomes.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -1026,10 +1028,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3613,
       "output_path": "data/curated/match_charting/stats/wta_ShotDirOutcomes.csv.gz",
-      "output_sha256": "882e6546c12150c6d2e5c0f9da622ab886a9b2c42014970bb03719931af2ed87",
-      "published_rows_after_append": 92845,
+      "output_sha256": "3b7c2edf616aa21e33491bb4807da137a4525df0fabf025c9195063bb51382a4",
+      "published_rows_after_append": 96458,
       "schema": [
         "match_id",
         "player",
@@ -1043,9 +1045,9 @@
         "shots_in_pts_lost"
       ],
       "source_path": "charting-w-stats-ShotDirOutcomes.csv",
-      "source_rows": 92845,
-      "source_sha256": "c0d11f093a06a62b9ead104e1af32a929f8540337dff668e4ce0727701a092fd",
-      "usable_source_rows": 92845
+      "source_rows": 96458,
+      "source_sha256": "d74ec15a54153c05c2fb3eb68ad4f7183582210f82a9519892845f82715a97aa",
+      "usable_source_rows": 96458
     },
     "stats/wta_ShotDirection.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -1053,10 +1055,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 1279,
       "output_path": "data/curated/match_charting/stats/wta_ShotDirection.csv.gz",
-      "output_sha256": "2f2ee6d227fac6f5b1ba18ec0166897860ab70a4c5fb58409a461f4a0a77ef9f",
-      "published_rows_after_append": 33495,
+      "output_sha256": "0b654a9e5547f5f8779cca12d54e25edcc8a46df6334e96ff27b78511f66bd1d",
+      "published_rows_after_append": 34774,
       "schema": [
         "match_id",
         "player",
@@ -1068,9 +1070,9 @@
         "inside_in"
       ],
       "source_path": "charting-w-stats-ShotDirection.csv",
-      "source_rows": 33495,
-      "source_sha256": "be2800483e2431c1b5143a7d9d12756d5d0a3eb572b3416e5e60411869786d1b",
-      "usable_source_rows": 33495
+      "source_rows": 34774,
+      "source_sha256": "00be41e3474d359f0d5859c3b6bef8e175af72499572ad42977b53d38beb78fa",
+      "usable_source_rows": 34774
     },
     "stats/wta_ShotTypes.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -1078,10 +1080,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 7193,
       "output_path": "data/curated/match_charting/stats/wta_ShotTypes.csv.gz",
-      "output_sha256": "969dc8f52ff1a6d9be4ae35f4204d7684547b2a1fb158760a86a6d04fd1fa2f3",
-      "published_rows_after_append": 185921,
+      "output_sha256": "6d8791cc1067b473518e8352e9483de4b881d3559282f3a97331cdd520c6f917",
+      "published_rows_after_append": 193114,
       "schema": [
         "match_id",
         "player",
@@ -1096,9 +1098,9 @@
         "shots_in_pts_lost"
       ],
       "source_path": "charting-w-stats-ShotTypes.csv",
-      "source_rows": 185921,
-      "source_sha256": "a46a03e72ad7aabc2248aff2ad63724176c34d2f6a71b480475a4b6fa488f5e7",
-      "usable_source_rows": 185921
+      "source_rows": 193114,
+      "source_sha256": "f11a985fc14529b84667abc3500eee9f7c433c896f1dbae191822fa2d5303567",
+      "usable_source_rows": 193114
     },
     "stats/wta_SnV.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -1106,10 +1108,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 323,
       "output_path": "data/curated/match_charting/stats/wta_SnV.csv.gz",
-      "output_sha256": "069dde1f2273a08c40d3f7e902035c9f0bfea989a81c7aa9e2819a38a2c766d8",
-      "published_rows_after_append": 6277,
+      "output_sha256": "16f93b017ba703b0ddff3f8c26a07c7584ab740fe36ff4e8641fcc4d02a85eaf",
+      "published_rows_after_append": 6600,
       "schema": [
         "match_id",
         "player",
@@ -1127,9 +1129,9 @@
         "total_shots"
       ],
       "source_path": "charting-w-stats-SnV.csv",
-      "source_rows": 6277,
-      "source_sha256": "ceff16c8eaa759dfc8f4fbcbc665720e150ea89d3755ceb7a1e53e070665c7aa",
-      "usable_source_rows": 6277
+      "source_rows": 6600,
+      "source_sha256": "70255be858f02017212fdd7e93c6588439891a88a73f16b8065c1577e83ecdd6",
+      "usable_source_rows": 6600
     },
     "stats/wta_SvBreakSplit.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -1137,10 +1139,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3521,
       "output_path": "data/curated/match_charting/stats/wta_SvBreakSplit.csv.gz",
-      "output_sha256": "c18e9538158233857cb7a2b8d51003eb1576ae6c3dece6349fc5c4bb60891bad",
-      "published_rows_after_append": 93246,
+      "output_sha256": "68a6838060f4a5e8e37a6661cbab82277fdb3e47a34f6949653e11a0f5e32e0d",
+      "published_rows_after_append": 96767,
       "schema": [
         "match_id",
         "player",
@@ -1159,9 +1161,9 @@
         "second_won_lte_3_shots"
       ],
       "source_path": "charting-w-stats-SvBreakSplit.csv",
-      "source_rows": 93246,
-      "source_sha256": "480bf8deee0b181b7a9d459f1c5eab22f098b309ab6eb3ea0835fbf840cbdda4",
-      "usable_source_rows": 93246
+      "source_rows": 96767,
+      "source_sha256": "e77a7a1a5628fb0722d57ef25582aeae6fc339c230f26d00d99ca890329eff4b",
+      "usable_source_rows": 96767
     },
     "stats/wta_SvBreakTotal.csv.gz": {
       "changed_existing_keys_ignored": 0,
@@ -1169,10 +1171,10 @@
       "duplicate_source_keys_collapsed": 0,
       "malformed_rows_recovered_from_match_id": 0,
       "malformed_rows_skipped": 0,
-      "new_rows_appended": 0,
+      "new_rows_appended": 3521,
       "output_path": "data/curated/match_charting/stats/wta_SvBreakTotal.csv.gz",
-      "output_sha256": "265b2a4d9d562b4eaa4ed47148d0a23b7874a8fb11d776a3eaae45ab946d06e6",
-      "published_rows_after_append": 93246,
+      "output_sha256": "45b0a945f70efdd212d86d96e97c9b7b82cf5b28cb691374fcb13c3abefb8834",
+      "published_rows_after_append": 96767,
       "schema": [
         "match_id",
         "player",
@@ -1187,37 +1189,40 @@
         "dfs"
       ],
       "source_path": "charting-w-stats-SvBreakTotal.csv",
-      "source_rows": 93246,
-      "source_sha256": "70d308a5af77426df3d947ddde35af25863e079e5309c21f2146119ba40ff52a",
-      "usable_source_rows": 93246
+      "source_rows": 96767,
+      "source_sha256": "796382a972ae24e3fc2615ce1ddeb49743cc9588a83e5fed5976e447107b0664",
+      "usable_source_rows": 96767
     }
   },
   "attribution": "Crowdsourced shot-by-shot professional tennis data by The Tennis Abstract Match Charting Project; https://github.com/JeffSackmann/tennis_MatchChartingProject",
   "coverage_note": "Contributor-charted subset of professional matches, not an exhaustive tour census. Statistics are post-match observations and must not be used directly as pre-match predictors.",
   "effective_match_link_coverage": {
-    "base_link_rows": 11822,
-    "effective_archive_link_count": 10282,
+    "base_link_rows": 12432,
+    "effective_archive_link_count": 10703,
     "effective_link_status_counts": {
       "ambiguous_candidate_tie": 18,
-      "unique_pair_nearest_date_candidate": 10282,
-      "unmatched_no_unique_pair_date_candidate": 1522
+      "unique_pair_nearest_date_candidate": 10703,
+      "unmatched_no_unique_pair_date_candidate": 1711
     },
     "link_method_limit": "Unique player/date candidate links are not official IDs or score-verified links; preserve unresolved statuses.",
-    "unique_chart_match_ids": 11822
+    "unique_chart_match_ids": 12432
   },
   "match_link_correction_rows_appended": 14,
   "match_link_corrections_overlay": "data/curated/match_charting/match_link_corrections.csv.gz",
   "match_link_file": "data/curated/match_charting/match_links.csv.gz",
   "match_link_method": "Same tour, unordered normalized player-name pair, same calendar year, source date within 14 days of archive exact match date or event date, surface agreement when both are known; a unique nearest candidate is required. This is a candidate crosswalk, not an official ID match.",
-  "new_match_link_status_counts": {},
-  "new_match_links_added": 0,
+  "new_match_link_status_counts": {
+    "unique_pair_nearest_date_candidate": 421,
+    "unmatched_no_unique_pair_date_candidate": 189
+  },
+  "new_match_links_added": 610,
   "processing_schema_version": 3,
-  "refreshed_at_utc": "2026-10-27T06:55:24.058953+00:00",
+  "refreshed_at_utc": "2026-12-09T23:45:56.712890+00:00",
   "source": "Tennis Abstract Match Charting Project",
-  "source_correction_rows_appended": 13,
+  "source_correction_rows_appended": 241,
   "source_corrections_overlay": "data/curated/match_charting/source_corrections.csv.gz",
   "source_default_branch": "master",
   "source_license": "CC BY-NC-SA 4.0",
-  "source_revision": "1813a1309b7ed7ebf1c7e884b32bf675d00e4edf",
+  "source_revision": "4d704ceefc1348940b5daaab15d8c424ee21d984",
   "source_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject"
 }
