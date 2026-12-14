@@ -1,9 +1,9 @@
 {
-  "feature_rows_checked": 10574,
+  "feature_rows_checked": 10599,
   "corrected_rows": 2713,
   "corrected_price_values": 5368,
-  "source_sha256": "c4df1b173da61ab3f20c8fb598137fcb4b9fef00eea3b62a1fa29189dd9acd71",
-  "feature_sha256": "ec6a799d5dda51d3e9d1b5f52d138a35338c45169ea4339fb0ac9d2bff198dba",
+  "source_sha256": "00af3978658fe5df435ef668666f4e0d043edfaf254bec82df56c839742ca610",
+  "feature_sha256": "4db8a9cf0bed2ef3e638c00aa007a995bf13596b56e858c3a1867de0de93e5ac",
   "corrections_sha256": "cedea70f0e6c63466e5db4792bce223fefa2dca77be6039099a8a8705353f8a8",
   "policy": "Join on record_id and replace all four odds fields for matched rows, including blanks. Existing feature bytes remain unchanged."
 }
