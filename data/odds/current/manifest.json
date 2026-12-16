@@ -44,7 +44,7 @@
   "excluded_records_sha256": "90df68d31a675f7d1ce22a8c33b62660c40952549be2576ffb6e2d1223977ce8",
   "history_corrected_rows": 2869,
   "inputs": {
-    "data/odds/atp_wta_match_odds.csv": "cc1da53e748541b5e1a5187cae3e9ab76231234da53f036d2d0295efa5364dae",
+    "data/odds/atp_wta_match_odds.csv": "8f475cf01cf70179c137b010b63c00980b07ea6e3a79813e2dc9f685642b7c47",
     "data/odds/linked_odds_sackmann.csv.gz": "b5b686e26271a8eaac34064bd5364556d1db11c7f1196703acdec190fc0dcfc9",
     "data/source_files.json": "568295797704108fa2ed6e773a805d7019bd637b1e579893ef4f9f466a3195c4",
     "scripts/build_current_recent_snapshot.py": "804eb10873450367294282a277b39152ba1168dce8e8ce7214a70d28f1539447",
@@ -55,11 +55,11 @@
     "scripts/recent_odds_mapping.py": "3dfbbe3a9fe5b1c47f29e6eac4e183af0a78cf02291007202028d7f94cc5a1ea"
   },
   "new_rows_vs_archive": 0,
-  "published_archive_rows": 10715,
-  "rows": 10604,
+  "published_archive_rows": 10757,
+  "rows": 10646,
   "schema_version": 1,
   "scope": "Replaceable current-source reconstruction; immutable original rows remain in the legacy archive. Event dates and 28-day embargo are availability proxies, not verified result publication timestamps.",
-  "skipped_unverified_identity": 4417,
-  "snapshot_sha256": "6e2bc224caab4eff1dc0051a585d16f71c4a1a01d52db3ab9835caa227bb6c0a",
-  "source_feature_archive_sha256": "026d035f70aff739b61a4cada5fa96d5178cf6a218f7b1f1916218deaa8fe954"
+  "skipped_unverified_identity": 4452,
+  "snapshot_sha256": "3be5ceaed45a3affa5645c89b203858164a960ff9eb0691ad8c49f4f22951db2",
+  "source_feature_archive_sha256": "5069f264ff114fd22c635f0a834008ee567ed37c37ddb9828ceced9a2e4a020e"
 }

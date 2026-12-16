@@ -4,7 +4,7 @@ As of 2026-12-16. Rebuild: `python scripts/audit_repository_quality.py`.
 
 | Current release | Rows | Date range | Integrity failures |
 |---|---:|---|---:|
-| [recent_enriched](../data/odds/recent_model_features_enriched.csv.gz) | 10,604 | 2026-06-16 to 2026-12-15 | 0 |
+| [recent_enriched](../data/odds/recent_model_features_enriched.csv.gz) | 10,646 | 2026-06-16 to 2026-12-15 | 0 |
 | [main_draw_release](../data/curated/research_release/main_draw_features.csv.gz) | 146,810 | 2000-01-03 to 2026-11-08 | 0 |
 | [main_tour_event_release](../data/curated/research_release/main_tour_event_features.csv.gz) | 148,805 | 2000-01-03 to 2026-11-21 | 0 |
 
