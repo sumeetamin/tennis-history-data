@@ -1,20 +1,20 @@
 {
-  "total_rows": 10641,
+  "total_rows": 10715,
   "date_buffer_days": 14,
   "history_embargo_days": 28,
   "archive_max_event_date": {
     "atp": "2026-06-01",
     "wta": "2026-06-02"
   },
-  "skipped_unverified_identity": 4263,
+  "skipped_unverified_identity": 4417,
   "future_dated_rows_skipped": 0,
-  "eligible_recent_results_replayed": 10530,
+  "eligible_recent_results_replayed": 10604,
   "history_policy": "Replay all eligible recent source results, including previously exported IDs, in date/record-ID order; emit only unseen IDs. Existing rows are never revised for later-arriving backfills.",
   "date_range": [
     "2026-06-16",
-    "2026-12-13"
+    "2026-12-15"
   ],
-  "sha256": "d4fc92a9fd3cc6ef06e82dddc1aa01229b7b67b8e0a29c6785d6b559a81845ef",
+  "sha256": "026d035f70aff739b61a4cada5fa96d5178cf6a218f7b1f1916218deaa8fe954",
   "feature_file": "data/odds/recent_model_features.csv.gz",
   "policy": "Strict crosswalk-derived player IDs and matching observed names only; completed scores dated no later than the current UTC date; immutable append-only output. No match scores, outcomes, or post-match statistics are features."
 }
