@@ -1,20 +1,20 @@
 {
   "canonical_snapshot": "data/odds/current/recent_model_features.csv.gz",
   "counts_by_event_level": {
-    "challenger": 5487,
+    "challenger": 5497,
     "grand_slam": 334,
-    "itf": 3334,
+    "itf": 3345,
     "main_tour": 1067,
     "masters": 592,
     "unknown": 14
   },
   "counts_by_season": {
-    "2026": 10828
+    "2026": 10849
   },
   "counts_by_source_round_code": {
     "1": 1853,
-    "10": 474,
-    "12": 230,
+    "10": 493,
+    "12": 232,
     "2": 416,
     "3": 1263,
     "4": 3534,
@@ -27,13 +27,13 @@
   },
   "counts_by_surface": {
     "Carpet": 25,
-    "Clay": 3594,
+    "Clay": 3606,
     "Grass": 414,
-    "Hard": 6795
+    "Hard": 6804
   },
   "counts_by_tour": {
-    "atp": 6652,
-    "wta": 4176
+    "atp": 6664,
+    "wta": 4185
   },
   "data_sources": {
     "identity": "Strict unique provider-player-ID/name crosswalk",
@@ -43,110 +43,110 @@
   },
   "date_range": [
     "2026-06-16",
-    "2026-12-19"
+    "2026-12-20"
   ],
   "draw_status_counts": {
-    "main_draw": 230,
-    "unknown": 10598
+    "main_draw": 232,
+    "unknown": 10617
   },
   "excluded_legacy_rows": 111,
   "field_missingness": {
     "p1_age": {
-      "available": 9806,
-      "coverage_pct": 90.56,
+      "available": 9827,
+      "coverage_pct": 90.58,
       "missing": 1022
     },
     "p1_hand": {
-      "available": 6869,
-      "coverage_pct": 63.44,
-      "missing": 3959
+      "available": 6880,
+      "coverage_pct": 63.42,
+      "missing": 3969
     },
     "p1_ht": {
-      "available": 5257,
-      "coverage_pct": 48.55,
-      "missing": 5571
+      "available": 5264,
+      "coverage_pct": 48.52,
+      "missing": 5585
     },
     "p1_prior_matches": {
-      "available": 10828,
+      "available": 10849,
       "coverage_pct": 100.0,
       "missing": 0
     },
     "p1_rank": {
       "available": 3034,
-      "coverage_pct": 28.02,
-      "missing": 7794
+      "coverage_pct": 27.97,
+      "missing": 7815
     },
     "p1_rank_points": {
       "available": 3034,
-      "coverage_pct": 28.02,
-      "missing": 7794
+      "coverage_pct": 27.97,
+      "missing": 7815
     },
     "p1_recent365_matches": {
-      "available": 10828,
+      "available": 10849,
       "coverage_pct": 100.0,
       "missing": 0
     },
     "p1_surface_prior_matches": {
-      "available": 10828,
+      "available": 10849,
       "coverage_pct": 100.0,
       "missing": 0
     },
     "p2_age": {
-      "available": 9783,
-      "coverage_pct": 90.35,
-      "missing": 1045
+      "available": 9801,
+      "coverage_pct": 90.34,
+      "missing": 1048
     },
     "p2_hand": {
-      "available": 6872,
-      "coverage_pct": 63.47,
-      "missing": 3956
+      "available": 6887,
+      "coverage_pct": 63.48,
+      "missing": 3962
     },
     "p2_ht": {
-      "available": 5325,
-      "coverage_pct": 49.18,
-      "missing": 5503
+      "available": 5338,
+      "coverage_pct": 49.2,
+      "missing": 5511
     },
     "p2_prior_matches": {
-      "available": 10828,
+      "available": 10849,
       "coverage_pct": 100.0,
       "missing": 0
     },
     "p2_rank": {
       "available": 3018,
-      "coverage_pct": 27.87,
-      "missing": 7810
+      "coverage_pct": 27.82,
+      "missing": 7831
     },
     "p2_rank_points": {
       "available": 3018,
-      "coverage_pct": 27.87,
-      "missing": 7810
+      "coverage_pct": 27.82,
+      "missing": 7831
     },
     "p2_recent365_matches": {
-      "available": 10828,
+      "available": 10849,
       "coverage_pct": 100.0,
       "missing": 0
     },
     "p2_surface_prior_matches": {
-      "available": 10828,
+      "available": 10849,
       "coverage_pct": 100.0,
       "missing": 0
     },
     "round": {
-      "available": 230,
-      "coverage_pct": 2.12,
-      "missing": 10598
+      "available": 232,
+      "coverage_pct": 2.14,
+      "missing": 10617
     },
     "tourney_level": {
-      "available": 10814,
+      "available": 10835,
       "coverage_pct": 99.87,
       "missing": 14
     }
   },
   "files": {
     "data/odds/recent_lower_tier_event_features.csv.gz": {
-      "bytes": 2224727,
-      "rows": 8821,
-      "sha256": "28a54521aa3e6afdb9f0db12f724ca18403ea830a546f7b5100eae2110ea5f35"
+      "bytes": 2229816,
+      "rows": 8842,
+      "sha256": "8af1bc0f31d57ebe09de94d208e234ab9d00c0e3e8cd4a9535e6dd0879d2f5dd"
     },
     "data/odds/recent_main_tour_event_features.csv.gz": {
       "bytes": 527887,
@@ -154,116 +154,116 @@
       "sha256": "9c55e4e5bb865ff7bbe901ef99cf817d899ca03d21f955c4eec33ff13564a100"
     },
     "data/odds/recent_model_features_enriched.csv.gz": {
-      "bytes": 2839189,
-      "rows": 10828,
-      "sha256": "93a0101a20f78879b4ebe248c2d2f6bf89ac631fa6a9fb08fac75b09f03c048b"
+      "bytes": 2844280,
+      "rows": 10849,
+      "sha256": "333acb2178efb1fe70bebdfadf5cbd1500420709d6bd8938326994e2616cf0e5"
     }
   },
   "history_corrected_rows": 2869,
   "identity_target": {
     "duplicate_record_ids": 0,
     "p1_won_counts": {
-      "0": 5439,
-      "1": 5389
+      "0": 5451,
+      "1": 5398
     },
-    "unique_record_ids": 10828
+    "unique_record_ids": 10849
   },
   "inputs": {
-    "data/odds/atp_wta_match_odds.csv": "951ad574e258d9ec2af345c26ccf049af8fe6930ac8433d5d23ff14af09e339c",
-    "data/odds/current/recent_model_features.csv.gz": "6cca4939b9639253ffcdb50b575dadae8c4551d9af2e236e0bd7f619d4454573",
-    "data/odds/recent_player_profiles.csv.gz": "549a705ae140ba68a478cb36a7e9a6b3c258415add51ddfddca403c98e749887",
+    "data/odds/atp_wta_match_odds.csv": "1ea9c474086d6e8ca21676ee5810d4c724eb6ec10efce792753bd9538a672cf1",
+    "data/odds/current/recent_model_features.csv.gz": "b9cb25063dcf539f7611233835201a1f89ce934353494400cc2fbdb022e90646",
+    "data/odds/recent_player_profiles.csv.gz": "54199a4020d7d44a1331c82436c03df7d1f5977902b82603a76d40cd0f331acd",
     "data/odds/recent_ranking_fallbacks.csv.gz": "2ca135792fbb424b277c5bfacae632f91b67f527dd74c62e1fdf55f032ce18a8"
   },
   "main_tour_subset_note": "Main Tour, Masters, and Grand Slam event categories; qualifying-stage rows are not independently removed.",
   "missingness_by_event_level": {
     "challenger": {
       "p1_age": {
-        "available": 5231,
-        "coverage_pct": 95.33,
+        "available": 5241,
+        "coverage_pct": 95.34,
         "missing": 256
       },
       "p1_hand": {
-        "available": 3997,
+        "available": 4004,
         "coverage_pct": 72.84,
-        "missing": 1490
+        "missing": 1493
       },
       "p1_ht": {
-        "available": 3123,
-        "coverage_pct": 56.92,
-        "missing": 2364
+        "available": 3128,
+        "coverage_pct": 56.9,
+        "missing": 2369
       },
       "p1_prior_matches": {
-        "available": 5487,
+        "available": 5497,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_rank": {
         "available": 1830,
-        "coverage_pct": 33.35,
-        "missing": 3657
+        "coverage_pct": 33.29,
+        "missing": 3667
       },
       "p1_rank_points": {
         "available": 1830,
-        "coverage_pct": 33.35,
-        "missing": 3657
+        "coverage_pct": 33.29,
+        "missing": 3667
       },
       "p1_recent365_matches": {
-        "available": 5487,
+        "available": 5497,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_surface_prior_matches": {
-        "available": 5487,
+        "available": 5497,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_age": {
-        "available": 5200,
-        "coverage_pct": 94.77,
-        "missing": 287
+        "available": 5209,
+        "coverage_pct": 94.76,
+        "missing": 288
       },
       "p2_hand": {
-        "available": 3967,
-        "coverage_pct": 72.3,
-        "missing": 1520
+        "available": 3975,
+        "coverage_pct": 72.31,
+        "missing": 1522
       },
       "p2_ht": {
-        "available": 3105,
-        "coverage_pct": 56.59,
-        "missing": 2382
+        "available": 3112,
+        "coverage_pct": 56.61,
+        "missing": 2385
       },
       "p2_prior_matches": {
-        "available": 5487,
+        "available": 5497,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_rank": {
         "available": 1820,
-        "coverage_pct": 33.17,
-        "missing": 3667
+        "coverage_pct": 33.11,
+        "missing": 3677
       },
       "p2_rank_points": {
         "available": 1820,
-        "coverage_pct": 33.17,
-        "missing": 3667
+        "coverage_pct": 33.11,
+        "missing": 3677
       },
       "p2_recent365_matches": {
-        "available": 5487,
+        "available": 5497,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_surface_prior_matches": {
-        "available": 5487,
+        "available": 5497,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "round": {
-        "available": 121,
-        "coverage_pct": 2.21,
-        "missing": 5366
+        "available": 122,
+        "coverage_pct": 2.22,
+        "missing": 5375
       },
       "tourney_level": {
-        "available": 5487,
+        "available": 5497,
         "coverage_pct": 100.0,
         "missing": 0
       }
@@ -362,92 +362,92 @@
     },
     "itf": {
       "p1_age": {
-        "available": 2577,
-        "coverage_pct": 77.29,
+        "available": 2588,
+        "coverage_pct": 77.37,
         "missing": 757
       },
       "p1_hand": {
-        "available": 1037,
-        "coverage_pct": 31.1,
-        "missing": 2297
+        "available": 1041,
+        "coverage_pct": 31.12,
+        "missing": 2304
       },
       "p1_ht": {
-        "available": 635,
-        "coverage_pct": 19.05,
-        "missing": 2699
+        "available": 637,
+        "coverage_pct": 19.04,
+        "missing": 2708
       },
       "p1_prior_matches": {
-        "available": 3334,
+        "available": 3345,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_rank": {
         "available": 0,
         "coverage_pct": 0.0,
-        "missing": 3334
+        "missing": 3345
       },
       "p1_rank_points": {
         "available": 0,
         "coverage_pct": 0.0,
-        "missing": 3334
+        "missing": 3345
       },
       "p1_recent365_matches": {
-        "available": 3334,
+        "available": 3345,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_surface_prior_matches": {
-        "available": 3334,
+        "available": 3345,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_age": {
-        "available": 2584,
-        "coverage_pct": 77.5,
-        "missing": 750
+        "available": 2593,
+        "coverage_pct": 77.52,
+        "missing": 752
       },
       "p2_hand": {
-        "available": 1080,
-        "coverage_pct": 32.39,
-        "missing": 2254
+        "available": 1087,
+        "coverage_pct": 32.5,
+        "missing": 2258
       },
       "p2_ht": {
-        "available": 690,
-        "coverage_pct": 20.7,
-        "missing": 2644
+        "available": 696,
+        "coverage_pct": 20.81,
+        "missing": 2649
       },
       "p2_prior_matches": {
-        "available": 3334,
+        "available": 3345,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_rank": {
         "available": 0,
         "coverage_pct": 0.0,
-        "missing": 3334
+        "missing": 3345
       },
       "p2_rank_points": {
         "available": 0,
         "coverage_pct": 0.0,
-        "missing": 3334
+        "missing": 3345
       },
       "p2_recent365_matches": {
-        "available": 3334,
+        "available": 3345,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_surface_prior_matches": {
-        "available": 3334,
+        "available": 3345,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "round": {
-        "available": 79,
-        "coverage_pct": 2.37,
-        "missing": 3255
+        "available": 80,
+        "coverage_pct": 2.39,
+        "missing": 3265
       },
       "tourney_level": {
-        "available": 3334,
+        "available": 3345,
         "coverage_pct": 100.0,
         "missing": 0
       }
@@ -732,92 +732,92 @@
   "missingness_by_season": {
     "2026": {
       "p1_age": {
-        "available": 9806,
-        "coverage_pct": 90.56,
+        "available": 9827,
+        "coverage_pct": 90.58,
         "missing": 1022
       },
       "p1_hand": {
-        "available": 6869,
-        "coverage_pct": 63.44,
-        "missing": 3959
+        "available": 6880,
+        "coverage_pct": 63.42,
+        "missing": 3969
       },
       "p1_ht": {
-        "available": 5257,
-        "coverage_pct": 48.55,
-        "missing": 5571
+        "available": 5264,
+        "coverage_pct": 48.52,
+        "missing": 5585
       },
       "p1_prior_matches": {
-        "available": 10828,
+        "available": 10849,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_rank": {
         "available": 3034,
-        "coverage_pct": 28.02,
-        "missing": 7794
+        "coverage_pct": 27.97,
+        "missing": 7815
       },
       "p1_rank_points": {
         "available": 3034,
-        "coverage_pct": 28.02,
-        "missing": 7794
+        "coverage_pct": 27.97,
+        "missing": 7815
       },
       "p1_recent365_matches": {
-        "available": 10828,
+        "available": 10849,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_surface_prior_matches": {
-        "available": 10828,
+        "available": 10849,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_age": {
-        "available": 9783,
-        "coverage_pct": 90.35,
-        "missing": 1045
+        "available": 9801,
+        "coverage_pct": 90.34,
+        "missing": 1048
       },
       "p2_hand": {
-        "available": 6872,
-        "coverage_pct": 63.47,
-        "missing": 3956
+        "available": 6887,
+        "coverage_pct": 63.48,
+        "missing": 3962
       },
       "p2_ht": {
-        "available": 5325,
-        "coverage_pct": 49.18,
-        "missing": 5503
+        "available": 5338,
+        "coverage_pct": 49.2,
+        "missing": 5511
       },
       "p2_prior_matches": {
-        "available": 10828,
+        "available": 10849,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_rank": {
         "available": 3018,
-        "coverage_pct": 27.87,
-        "missing": 7810
+        "coverage_pct": 27.82,
+        "missing": 7831
       },
       "p2_rank_points": {
         "available": 3018,
-        "coverage_pct": 27.87,
-        "missing": 7810
+        "coverage_pct": 27.82,
+        "missing": 7831
       },
       "p2_recent365_matches": {
-        "available": 10828,
+        "available": 10849,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_surface_prior_matches": {
-        "available": 10828,
+        "available": 10849,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "round": {
-        "available": 230,
-        "coverage_pct": 2.12,
-        "missing": 10598
+        "available": 232,
+        "coverage_pct": 2.14,
+        "missing": 10617
       },
       "tourney_level": {
-        "available": 10814,
+        "available": 10835,
         "coverage_pct": 99.87,
         "missing": 14
       }
@@ -918,92 +918,92 @@
     },
     "Clay": {
       "p1_age": {
-        "available": 3229,
-        "coverage_pct": 89.84,
+        "available": 3241,
+        "coverage_pct": 89.88,
         "missing": 365
       },
       "p1_hand": {
-        "available": 2231,
-        "coverage_pct": 62.08,
-        "missing": 1363
+        "available": 2238,
+        "coverage_pct": 62.06,
+        "missing": 1368
       },
       "p1_ht": {
-        "available": 1728,
-        "coverage_pct": 48.08,
-        "missing": 1866
+        "available": 1732,
+        "coverage_pct": 48.03,
+        "missing": 1874
       },
       "p1_prior_matches": {
-        "available": 3594,
+        "available": 3606,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_rank": {
         "available": 1230,
-        "coverage_pct": 34.22,
-        "missing": 2364
+        "coverage_pct": 34.11,
+        "missing": 2376
       },
       "p1_rank_points": {
         "available": 1230,
-        "coverage_pct": 34.22,
-        "missing": 2364
+        "coverage_pct": 34.11,
+        "missing": 2376
       },
       "p1_recent365_matches": {
-        "available": 3594,
+        "available": 3606,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_surface_prior_matches": {
-        "available": 3594,
+        "available": 3606,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_age": {
-        "available": 3233,
-        "coverage_pct": 89.96,
-        "missing": 361
+        "available": 3242,
+        "coverage_pct": 89.91,
+        "missing": 364
       },
       "p2_hand": {
-        "available": 2279,
-        "coverage_pct": 63.41,
-        "missing": 1315
+        "available": 2286,
+        "coverage_pct": 63.39,
+        "missing": 1320
       },
       "p2_ht": {
-        "available": 1758,
-        "coverage_pct": 48.91,
-        "missing": 1836
+        "available": 1763,
+        "coverage_pct": 48.89,
+        "missing": 1843
       },
       "p2_prior_matches": {
-        "available": 3594,
+        "available": 3606,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_rank": {
         "available": 1227,
-        "coverage_pct": 34.14,
-        "missing": 2367
+        "coverage_pct": 34.03,
+        "missing": 2379
       },
       "p2_rank_points": {
         "available": 1227,
-        "coverage_pct": 34.14,
-        "missing": 2367
+        "coverage_pct": 34.03,
+        "missing": 2379
       },
       "p2_recent365_matches": {
-        "available": 3594,
+        "available": 3606,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_surface_prior_matches": {
-        "available": 3594,
+        "available": 3606,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "round": {
         "available": 83,
-        "coverage_pct": 2.31,
-        "missing": 3511
+        "coverage_pct": 2.3,
+        "missing": 3523
       },
       "tourney_level": {
-        "available": 3591,
+        "available": 3603,
         "coverage_pct": 99.92,
         "missing": 3
       }
@@ -1102,92 +1102,92 @@
     },
     "Hard": {
       "p1_age": {
-        "available": 6152,
-        "coverage_pct": 90.54,
+        "available": 6161,
+        "coverage_pct": 90.55,
         "missing": 643
       },
       "p1_hand": {
-        "available": 4251,
-        "coverage_pct": 62.56,
-        "missing": 2544
+        "available": 4255,
+        "coverage_pct": 62.54,
+        "missing": 2549
       },
       "p1_ht": {
-        "available": 3211,
-        "coverage_pct": 47.26,
-        "missing": 3584
+        "available": 3214,
+        "coverage_pct": 47.24,
+        "missing": 3590
       },
       "p1_prior_matches": {
-        "available": 6795,
+        "available": 6804,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_rank": {
         "available": 1390,
-        "coverage_pct": 20.46,
-        "missing": 5405
+        "coverage_pct": 20.43,
+        "missing": 5414
       },
       "p1_rank_points": {
         "available": 1390,
-        "coverage_pct": 20.46,
-        "missing": 5405
+        "coverage_pct": 20.43,
+        "missing": 5414
       },
       "p1_recent365_matches": {
-        "available": 6795,
+        "available": 6804,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_surface_prior_matches": {
-        "available": 6795,
+        "available": 6804,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_age": {
-        "available": 6120,
-        "coverage_pct": 90.07,
+        "available": 6129,
+        "coverage_pct": 90.08,
         "missing": 675
       },
       "p2_hand": {
-        "available": 4215,
-        "coverage_pct": 62.03,
-        "missing": 2580
+        "available": 4223,
+        "coverage_pct": 62.07,
+        "missing": 2581
       },
       "p2_ht": {
-        "available": 3257,
-        "coverage_pct": 47.93,
-        "missing": 3538
+        "available": 3265,
+        "coverage_pct": 47.99,
+        "missing": 3539
       },
       "p2_prior_matches": {
-        "available": 6795,
+        "available": 6804,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_rank": {
         "available": 1377,
-        "coverage_pct": 20.26,
-        "missing": 5418
+        "coverage_pct": 20.24,
+        "missing": 5427
       },
       "p2_rank_points": {
         "available": 1377,
-        "coverage_pct": 20.26,
-        "missing": 5418
+        "coverage_pct": 20.24,
+        "missing": 5427
       },
       "p2_recent365_matches": {
-        "available": 6795,
+        "available": 6804,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_surface_prior_matches": {
-        "available": 6795,
+        "available": 6804,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "round": {
-        "available": 139,
-        "coverage_pct": 2.05,
-        "missing": 6656
+        "available": 141,
+        "coverage_pct": 2.07,
+        "missing": 6663
       },
       "tourney_level": {
-        "available": 6784,
+        "available": 6793,
         "coverage_pct": 99.84,
         "missing": 11
       }
@@ -1196,209 +1196,209 @@
   "missingness_by_tour": {
     "atp": {
       "p1_age": {
-        "available": 6280,
-        "coverage_pct": 94.41,
+        "available": 6292,
+        "coverage_pct": 94.42,
         "missing": 372
       },
       "p1_hand": {
-        "available": 4808,
-        "coverage_pct": 72.28,
-        "missing": 1844
+        "available": 4815,
+        "coverage_pct": 72.25,
+        "missing": 1849
       },
       "p1_ht": {
-        "available": 4297,
-        "coverage_pct": 64.6,
-        "missing": 2355
+        "available": 4303,
+        "coverage_pct": 64.57,
+        "missing": 2361
       },
       "p1_prior_matches": {
-        "available": 6652,
+        "available": 6664,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_rank": {
         "available": 2077,
-        "coverage_pct": 31.22,
-        "missing": 4575
+        "coverage_pct": 31.17,
+        "missing": 4587
       },
       "p1_rank_points": {
         "available": 2077,
-        "coverage_pct": 31.22,
-        "missing": 4575
+        "coverage_pct": 31.17,
+        "missing": 4587
       },
       "p1_recent365_matches": {
-        "available": 6652,
+        "available": 6664,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_surface_prior_matches": {
-        "available": 6652,
+        "available": 6664,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_age": {
-        "available": 6267,
+        "available": 6278,
         "coverage_pct": 94.21,
-        "missing": 385
+        "missing": 386
       },
       "p2_hand": {
-        "available": 4794,
-        "coverage_pct": 72.07,
-        "missing": 1858
+        "available": 4805,
+        "coverage_pct": 72.1,
+        "missing": 1859
       },
       "p2_ht": {
-        "available": 4328,
-        "coverage_pct": 65.06,
-        "missing": 2324
+        "available": 4339,
+        "coverage_pct": 65.11,
+        "missing": 2325
       },
       "p2_prior_matches": {
-        "available": 6652,
+        "available": 6664,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_rank": {
         "available": 2065,
-        "coverage_pct": 31.04,
-        "missing": 4587
+        "coverage_pct": 30.99,
+        "missing": 4599
       },
       "p2_rank_points": {
         "available": 2065,
-        "coverage_pct": 31.04,
-        "missing": 4587
+        "coverage_pct": 30.99,
+        "missing": 4599
       },
       "p2_recent365_matches": {
-        "available": 6652,
+        "available": 6664,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_surface_prior_matches": {
-        "available": 6652,
+        "available": 6664,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "round": {
-        "available": 148,
-        "coverage_pct": 2.22,
-        "missing": 6504
+        "available": 149,
+        "coverage_pct": 2.24,
+        "missing": 6515
       },
       "tourney_level": {
-        "available": 6646,
+        "available": 6658,
         "coverage_pct": 99.91,
         "missing": 6
       }
     },
     "wta": {
       "p1_age": {
-        "available": 3526,
-        "coverage_pct": 84.43,
+        "available": 3535,
+        "coverage_pct": 84.47,
         "missing": 650
       },
       "p1_hand": {
-        "available": 2061,
-        "coverage_pct": 49.35,
-        "missing": 2115
+        "available": 2065,
+        "coverage_pct": 49.34,
+        "missing": 2120
       },
       "p1_ht": {
-        "available": 960,
-        "coverage_pct": 22.99,
-        "missing": 3216
+        "available": 961,
+        "coverage_pct": 22.96,
+        "missing": 3224
       },
       "p1_prior_matches": {
-        "available": 4176,
+        "available": 4185,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_rank": {
         "available": 957,
-        "coverage_pct": 22.92,
-        "missing": 3219
+        "coverage_pct": 22.87,
+        "missing": 3228
       },
       "p1_rank_points": {
         "available": 957,
-        "coverage_pct": 22.92,
-        "missing": 3219
+        "coverage_pct": 22.87,
+        "missing": 3228
       },
       "p1_recent365_matches": {
-        "available": 4176,
+        "available": 4185,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p1_surface_prior_matches": {
-        "available": 4176,
+        "available": 4185,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_age": {
-        "available": 3516,
-        "coverage_pct": 84.2,
-        "missing": 660
+        "available": 3523,
+        "coverage_pct": 84.18,
+        "missing": 662
       },
       "p2_hand": {
-        "available": 2078,
-        "coverage_pct": 49.76,
-        "missing": 2098
+        "available": 2082,
+        "coverage_pct": 49.75,
+        "missing": 2103
       },
       "p2_ht": {
-        "available": 997,
+        "available": 999,
         "coverage_pct": 23.87,
-        "missing": 3179
+        "missing": 3186
       },
       "p2_prior_matches": {
-        "available": 4176,
+        "available": 4185,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_rank": {
         "available": 953,
-        "coverage_pct": 22.82,
-        "missing": 3223
+        "coverage_pct": 22.77,
+        "missing": 3232
       },
       "p2_rank_points": {
         "available": 953,
-        "coverage_pct": 22.82,
-        "missing": 3223
+        "coverage_pct": 22.77,
+        "missing": 3232
       },
       "p2_recent365_matches": {
-        "available": 4176,
+        "available": 4185,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "p2_surface_prior_matches": {
-        "available": 4176,
+        "available": 4185,
         "coverage_pct": 100.0,
         "missing": 0
       },
       "round": {
-        "available": 82,
-        "coverage_pct": 1.96,
-        "missing": 4094
+        "available": 83,
+        "coverage_pct": 1.98,
+        "missing": 4102
       },
       "tourney_level": {
-        "available": 4168,
+        "available": 4177,
         "coverage_pct": 99.81,
         "missing": 8
       }
     }
   },
   "odds": {
-    "last_pre_match_pair_rows": 8349,
-    "opening_pair_rows": 8504,
+    "last_pre_match_pair_rows": 8365,
+    "opening_pair_rows": 8520,
     "quote_timestamp_rows": 0,
     "timestamp_verified_rows": 0,
     "timing_note": "Prices have provider opening/last-pre-match labels but no verifiable quote timestamps."
   },
   "rank_snapshot_age_note": "Prior snapshots up to 90 days old are fallbacks, not actual match-day rankings; >14 days explicitly marked stale.",
   "round_code_note": "Source documents code 0 as pre-qualifications and code 12 as final. Intermediate codes are preserved, not guessed into round names.",
-  "rows": 10828,
+  "rows": 10849,
   "source_join_missing_rows": 0,
-  "strict_identity_unverified_candidates_excluded": 4502,
+  "strict_identity_unverified_candidates_excluded": 4505,
   "subsets": {
     "all_levels": {
       "file": "data/odds/recent_model_features_enriched.csv.gz",
-      "rows": 10828
+      "rows": 10849
     },
     "challenger_itf_event_levels": {
       "file": "data/odds/recent_lower_tier_event_features.csv.gz",
-      "rows": 8821
+      "rows": 8842
     },
     "main_tour_event_levels": {
       "definition": "Main Tour, Masters, and Grand Slam event categories; qualifying stages remain identifiable only by raw round code.",
