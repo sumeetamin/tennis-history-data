@@ -1,22 +1,22 @@
 {
   "passed": true,
-  "match_rows": 1271280,
+  "match_rows": 1271325,
   "player_rows": 44229,
   "matches_by_source": {
     "sackmann": 1255705,
-    "valuebetennis": 15575
+    "valuebetennis": 15620
   },
   "latest_dates_by_source": {
     "sackmann": "2026-06-02",
-    "valuebetennis": "2026-12-23"
+    "valuebetennis": "2026-12-25"
   },
   "both_players_ranked": 1007004,
   "both_serve_counts_present": 330730,
-  "paired_opening_odds": 168866,
-  "exact_match_dates": 263459,
+  "paired_opening_odds": 168892,
+  "exact_match_dates": 263504,
   "ranking_values_filled": 55313,
-  "issue_ledger_rows": 217074,
-  "identity_candidate_rows_checked": 919,
+  "issue_ledger_rows": 217080,
+  "identity_candidate_rows_checked": 920,
   "profile_height_rows_checked": 44229,
   "implausible_source_profile_heights_omitted": 7,
   "scope": "Every exported row checked against local source values; IDs, date precision, rank timing, odds orientation, file hashes and counts. Does not prove source accuracy or exhaustive real-world coverage."

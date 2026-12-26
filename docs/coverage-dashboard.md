@@ -1,6 +1,6 @@
 # Coverage dashboard
 
-Generated from **1,271,280** post-2000 published match rows and **148,821** main-tour feature rows. Coverage counts are row availability, not proof that every real-world event is present.
+Generated from **1,271,325** post-2000 published match rows and **148,821** main-tour feature rows. Coverage counts are row availability, not proof that every real-world event is present.
 
 The machine-readable marginal breakdown is [`coverage_dimensions.csv`](../data/curated/post_2000/coverage_dimensions.csv); the complete report and definitions are in [`coverage_report.json`](../data/curated/post_2000/coverage_report.json). Each row reports population size, field-present rows, missing rows, and percent present for the selected dimension.
 
@@ -12,11 +12,11 @@ The machine-readable marginal breakdown is [`coverage_dimensions.csv`](../data/c
 | atp | challenger_main_draw | 131,351 |
 | atp | itf_or_futures_main_draw | 419,885 |
 | atp | qualifier | 61,018 |
-| atp | unclassified | 9,624 |
+| atp | unclassified | 9,643 |
 | wta | atp_wta_tour_main_draw | 73,029 |
 | wta | itf_or_futures_main_draw | 378,103 |
 | wta | qualifier | 113,335 |
-| wta | unclassified | 5,308 |
+| wta | unclassified | 5,334 |
 
 ## Timing and known gaps
 
@@ -26,4 +26,4 @@ The machine-readable marginal breakdown is [`coverage_dimensions.csv`](../data/c
 - A missing ranking, score, duration, or statistic remains missing. The dashboard counts its absence explicitly.
 - Qualifiers, Challenger main draws, Futures/ITF main draws, WTA ITF rows, and tour main draws are measured in separate population categories where source fields permit classification.
 
-Report CSV SHA-256: `6a0d825a036ca9806145276741a7a552d1200cdb27c6d9c126214607e993e8cb`.
+Report CSV SHA-256: `aca1e592327c2d0ef61bf3544a6df7c0c28c7276d3475b816d855be96410ae22`.
