@@ -1,47 +1,47 @@
 {
   "schema_version": 1,
-  "as_of_date": "2026-12-27",
-  "match_rows": 1271330,
-  "player_rows": 44229,
+  "as_of_date": "2026-12-28",
+  "match_rows": 1271402,
+  "player_rows": 44276,
   "matches_by_source": {
     "sackmann": 1255705,
-    "valuebetennis": 15625
+    "valuebetennis": 15697
   },
   "latest_dates_by_source": {
     "sackmann": "2026-06-02",
-    "valuebetennis": "2026-12-26"
+    "valuebetennis": "2026-12-27"
   },
   "player_appearances_by_identity_status": {
     "archive_id": 2511410,
-    "crosswalk_verified": 25641,
-    "ambiguous_archive_mapping": 365,
-    "provider_only": 5244
+    "crosswalk_verified": 25698,
+    "ambiguous_archive_mapping": 366,
+    "provider_only": 5330
   },
   "quality_flags": {
     "not_ordinary_completed_match": 46723,
     "missing_surface": 188,
-    "missing_detailed_match_statistics": 15625,
-    "unresolved_archive_identity": 4649
+    "missing_detailed_match_statistics": 15697,
+    "unresolved_archive_identity": 4711
   },
-  "name_only_identity_candidate_rows": 920,
+  "name_only_identity_candidate_rows": 927,
   "source_row_accounting": {
     "sackmann": 1255712,
     "valuebetennis_already_linked": 247884,
-    "valuebetennis_unlinked": 232699
+    "valuebetennis_unlinked": 232793
   },
   "excluded_rows_by_reason": {
     "sackmann:invalid_identity_or_extra_cells": 7,
     "valuebetennis:unlinked_within_archive_window": 47596,
     "valuebetennis:missing_score": 95120,
-    "valuebetennis:incomplete_or_unsupported_set": 72501,
+    "valuebetennis:incomplete_or_unsupported_set": 72512,
     "valuebetennis:incomplete_or_unknown_match_format": 732,
-    "valuebetennis:terminal_or_unsupported_score": 1075,
+    "valuebetennis:terminal_or_unsupported_score": 1086,
     "valuebetennis:winner_score_disagreement": 39,
     "valuebetennis:invalid_player_or_winner_id": 7,
     "valuebetennis:sets_after_match_decided": 4
   },
   "inputs_sha256": {
-    "data/odds/atp_wta_match_odds.csv": "3b06bd8d2453df21583dc199fba75774ca68d85770a46ad96cdd89738aac6998",
+    "data/odds/atp_wta_match_odds.csv": "44eac7800d5fa8542a98acfc75680eb7e9260499ee3a6a4f49188f06b0305aee",
     "data/odds/linked_odds_sackmann.csv.gz": "b5b686e26271a8eaac34064bd5364556d1db11c7f1196703acdec190fc0dcfc9",
     "data/processed/supplements/ranking_fallbacks.csv.gz": "d3c3aa4a424f65cb912c33ab5ac9e0e225229e445a4353432280f1227dabcb58",
     "data/processed/supplements/player_profile_enrichment.csv.gz": "8a1964a1cecd99aa9c0fc2918d7e8dadc7b632fb2ed27e530f8dabb275b36875"
@@ -362,27 +362,27 @@
     },
     {
       "path": "matches/wta_2026.csv.gz",
-      "rows": 15707,
-      "bytes": 1926807,
-      "sha256": "a5ea9f8fa0bbf0c4af219c61b6d81c9f50b0c2273f1c9e0cb1ef47072657b013"
+      "rows": 15730,
+      "bytes": 1928543,
+      "sha256": "24a952b6ced68af8bbb055b58b7c0512600306bf8160ff70e60a03f33aee4545"
     },
     {
       "path": "matches/atp_2026.csv.gz",
-      "rows": 24060,
-      "bytes": 2915371,
-      "sha256": "b914175b2a61c1631a24794c2fea4eada2563ac950fb54c4002e0a5bce068a19"
+      "rows": 24109,
+      "bytes": 2918614,
+      "sha256": "85238d8211ff476771a7853c0c5c9971db018227879e5cc3b075ed73fab17b18"
     },
     {
       "path": "players.csv.gz",
-      "rows": 44229,
-      "bytes": 1106193,
-      "sha256": "f0fa253a2a7074939855fb425e9827cbaab7991c9a0eca76123192b9327ed598"
+      "rows": 44276,
+      "bytes": 1107172,
+      "sha256": "5bb71b76cbff0c808868bba90bb9b3f664989d46858cf1dcd411fe0f5e9bf67b"
     },
     {
       "path": "player_identity_candidates.csv.gz",
-      "rows": 920,
-      "bytes": 32268,
-      "sha256": "019c26d76ada24d53ce843f75051e5f2aaeb156de498ee92d53086534ff65bd9"
+      "rows": 927,
+      "bytes": 32646,
+      "sha256": "c00c38c0763903704142f3bb6fad22598f7ab1be6f142c85f210a398a64c4d9c"
     }
   ],
   "scope": "Post-2000 available singles results; not an exhaustive census. Archive dates are tournament starts. Recent results require a complete supported score, agreeing winner, and a 14-day archive-end buffer. Missing values are not imputed.",
