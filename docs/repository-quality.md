@@ -1,6 +1,6 @@
 # Measured repository quality
 
-As of 2026-12-29. Rebuild: `python scripts/audit_repository_quality.py`.
+As of 2026-12-30. Rebuild: `python scripts/audit_repository_quality.py`.
 
 | Current release | Rows | Date range | Integrity failures |
 |---|---:|---|---:|
