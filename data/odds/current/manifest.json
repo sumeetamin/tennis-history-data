@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-30",
+  "as_of_date": "2026-12-31",
   "changed_fields": {
     "elo_diff": 2869,
     "odds_close_p2_decimal": 2641,
@@ -44,7 +44,7 @@
   "excluded_records_sha256": "90df68d31a675f7d1ce22a8c33b62660c40952549be2576ffb6e2d1223977ce8",
   "history_corrected_rows": 2869,
   "inputs": {
-    "data/odds/atp_wta_match_odds.csv": "84d08b82b77481e35f71c522957259748d7112fbd5618c9f42137b49cc6abcb2",
+    "data/odds/atp_wta_match_odds.csv": "a4d5366db0b96ff180fbfabf51d1e1def0196debec5acd7e096f2a945618796d",
     "data/odds/linked_odds_sackmann.csv.gz": "b5b686e26271a8eaac34064bd5364556d1db11c7f1196703acdec190fc0dcfc9",
     "data/source_files.json": "568295797704108fa2ed6e773a805d7019bd637b1e579893ef4f9f466a3195c4",
     "scripts/build_current_recent_snapshot.py": "804eb10873450367294282a277b39152ba1168dce8e8ce7214a70d28f1539447",
@@ -55,11 +55,11 @@
     "scripts/recent_odds_mapping.py": "3dfbbe3a9fe5b1c47f29e6eac4e183af0a78cf02291007202028d7f94cc5a1ea"
   },
   "new_rows_vs_archive": 0,
-  "published_archive_rows": 11110,
-  "rows": 10999,
+  "published_archive_rows": 11147,
+  "rows": 11036,
   "schema_version": 1,
   "scope": "Replaceable current-source reconstruction; immutable original rows remain in the legacy archive. Event dates and 28-day embargo are availability proxies, not verified result publication timestamps.",
-  "skipped_unverified_identity": 4753,
-  "snapshot_sha256": "8ba1f203aca055536eeeada4f46aa4fd23f72def063c8fa75460a275d5b466ae",
-  "source_feature_archive_sha256": "a034a0d1520b2e7d583625ae5c4313a49394c0b2e0da93bfe3c65876a58f83eb"
+  "skipped_unverified_identity": 4800,
+  "snapshot_sha256": "859945bd7527745f88c732f27a6d93e14f9f86aaa7b9887470a55be1e415ced4",
+  "source_feature_archive_sha256": "9842cf0ea5f07b4e9cab11e59b436c6ba13957c14ca5745450b956817a188eae"
 }

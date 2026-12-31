@@ -30,40 +30,40 @@
       "sha256": "9cb285954d8079799167d92f7d77e90f0ec595f81c0cde394621e1ea988a5bc1"
     },
     "data/odds/quotes/by_year/odds_quotes_2026.csv.gz": {
-      "bytes": 22557169,
-      "rows": 333680,
-      "sha256": "1ff55a37e69d1e6d9a76e778d9cbb352b29249f18cfdd67e45da979ebf332fd7"
+      "bytes": 22582583,
+      "rows": 333940,
+      "sha256": "03347575067a9c623ffd05068f2e453d62daba5356ec2d40876fde33b510179d"
     }
   },
   "identity_policy": "Provider match/player/event IDs and original CSV row numbers are retained; quote IDs include source row number because provider match IDs may be duplicated. Canonical player/event IDs are filled only when the strict archive match crosswalk identifies the match and exact player name.",
   "market": "Match winner, decimal price, one row per source player and quoted stage.",
-  "new_quotes_appended": 260,
+  "new_quotes_appended": 432,
   "quote_corrections_appended": 0,
   "quote_rows_by_tour": {
-    "atp": 1127068,
-    "wta": 795900
+    "atp": 1127124,
+    "wta": 796276
   },
-  "refreshed_at_utc": "2026-12-29T16:50:27+00:00",
-  "rows": 1922968,
+  "refreshed_at_utc": "2026-12-31T16:43:46+00:00",
+  "rows": 1923400,
   "schema_version": 3,
-  "sha256": "021b6da0cfaa0c3406cf1b2015eba16bb1d635039a18ada8e783d36831b25b7b",
+  "sha256": "5b30f72795a0666bc4c52b8b0e784c80e4fb772461395ac73b854506f233e76f",
   "source": "Valuebetennis historical tennis results and odds since 2021",
   "source_license": "CC BY 4.0",
   "source_match_date_range": [
     "2021-01-01",
     "2026-12-29"
   ],
-  "source_match_rows": 480742,
-  "source_sha256": "84d08b82b77481e35f71c522957259748d7112fbd5618c9f42137b49cc6abcb2",
+  "source_match_rows": 480850,
+  "source_sha256": "a4d5366db0b96ff180fbfabf51d1e1def0196debec5acd7e096f2a945618796d",
   "source_url": "https://www.valuebetennis.com/donnees.htm",
   "stage_counts": {
-    "atp:last_pre_match:missing": 345970,
-    "atp:last_pre_match:valid": 217564,
-    "atp:opening:missing": 292126,
-    "atp:opening:valid": 271408,
-    "wta:last_pre_match:missing": 239725,
+    "atp:last_pre_match:missing": 345996,
+    "atp:last_pre_match:valid": 217566,
+    "atp:opening:missing": 292152,
+    "atp:opening:valid": 271410,
+    "wta:last_pre_match:missing": 239913,
     "wta:last_pre_match:valid": 158225,
-    "wta:opening:missing": 198640,
+    "wta:opening:missing": 198828,
     "wta:opening:valid": 199310
   },
   "timestamp_policy": "No individual quote timestamp, verified match start time, time zone, or result-publication time is supplied. Those columns are intentionally blank; opening/last-pre-match stages are provider labels, not timestamp proof."

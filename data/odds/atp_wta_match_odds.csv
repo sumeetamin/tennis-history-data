@@ -480741,3 +480741,111 @@ match_id,date,tournoi,tournoi_id,categorie,genre,surface,tour,joueur1,joueur1_id
 1024646,2026-12-28 10:15:00,W35 Pune,17469,Challenger,wta,dur,2,Shihomi Li Xuan Leong,65266,Lakshmi Gowda,55291,,,,,65266,6-2 6-0,
 1024746,2026-12-29 00:00:00,M25 Bali,17467,ITF,atp,dur,4,Mukund Sasikumar,6938,Tin Chen,7846,1.189,4.440,,,6938,6-1 6-4,
 1024657,2026-12-29 00:43:00,M25 Bali,17467,ITF,atp,dur,4,Calvin Mueller,29302,Hao Sheng Koay,9425,1.209,4.180,1.224,4.330,29302,6-3 7-5,
+1025108,2026-12-01 00:00:00,M15 Tallahassee,17412,ITF,atp,dur intérieur,3,Ilija Palavestra,83700,Daniel Pero,85742,,,,,83700,6-0 6-1,
+1025109,2026-12-01 00:00:00,M15 Antalya,17387,ITF,atp,terre battue,3,Tim Vaisman,54990,Evan Galea,103227,,,,,54990,5-7 6-1 10-6,
+1025110,2026-12-01 00:00:00,M15 Antalya,17387,ITF,atp,terre battue,3,Gokberk Saritas,31552,Davide Profili,108823,,,,,31552,6-3 6-2,
+1025778,2026-12-01 00:00:00,W35 Boca Raton,17410,Challenger,wta,terre battue,1,Kira Matushkina,64629,Juliana Nicole Singeorzan,104950,,,,,64629,6-0 7-6(5),
+1025779,2026-12-01 00:00:00,W35 Boca Raton,17410,Challenger,wta,terre battue,1,Carolina Gomez,36205,Serafima Elizarova,106743,,,,,36205,3-6 6-4 10-5,
+1025780,2026-12-01 00:00:00,W35 Boca Raton,17410,Challenger,wta,terre battue,1,Elena-Teodora Cadar,13766,Amaliia Elizarova,106740,,,,,13766,6-3 6-3,
+1025781,2026-12-01 00:00:00,W15 Antalya,17392,ITF,wta,terre battue,3,Klara Vaja,74470,Sofija Milenkovic,82585,,,,,74470,6-2 6-2,
+1019426,2026-12-01 13:19:14,W35 Boca Raton,17410,Challenger,wta,terre battue,1,Diae El Jardi,18279,Olivia Dorner,73123,,,,,18279,7-5 6-4,
+1019445,2026-12-01 14:20:39,W35 Boca Raton,17410,Challenger,wta,terre battue,3,Malwina Rowinska,59374,Amelie Smejkalova,34586,,,,,59374,7-5 6-3,112
+1019571,2026-12-01 17:37:14,W15 Lima,17408,ITF,wta,terre battue,4,Andrea Ocampo,82273,Sabrina Matthews Bellido,108101,,,,,82273,6-0 6-1,65
+1019362,2026-12-01 19:19:00,W15 Lima,17408,ITF,wta,terre battue,4,Yuliana Lizarazo,1306,Fernanda Rain Contreras,34820,,,,,1306,6-3 6-1,103
+1025111,2026-12-02 00:00:00,M15 San Diego,17409,ITF,atp,dur,1,Jean Baptiste Badon,51600,Piotr Siekanowicz,55702,,,,,51600,7-5 6-2,
+1025112,2026-12-02 00:00:00,M15 San Diego,17409,ITF,atp,dur,3,Lambert Ruland,43455,Jared Horwood,94901,,,,,43455,6-4 6-3,
+1025113,2026-12-02 00:00:00,M15 San Diego,17409,ITF,atp,dur,3,Jean Baptiste Badon,51600,Denis Maijorov,102059,,,,,51600,6-1 7-5,
+1025114,2026-12-02 00:00:00,M15 San Diego,17409,ITF,atp,dur,3,Photos Photiades (2003),36799,Neo Niedner,41976,,,,,36799,6-3 4-6 10-7,
+1025115,2026-12-02 00:00:00,M15 San Diego,17409,ITF,atp,dur,3,Lasse Poertner,56809,Constantinos Djakouris,71559,,,,,56809,6-3 4-6 10-3,
+1025116,2026-12-02 00:00:00,M15 San Diego,17409,ITF,atp,dur,3,Henry Lieberman,45738,Alexander Guajardo,100257,,,,,45738,6-4 6-2,
+1025117,2026-12-02 00:00:00,M15 San Diego,17409,ITF,atp,dur,3,Manvydas Balciunas,71123,Felipe Vazquez,94038,,,,,71123,7-6(3) ret.,
+1025782,2026-12-02 00:00:00,W35 Boca Raton,17410,Challenger,wta,terre battue,4,Elena-Teodora Cadar,13766,Dominika Podhajecka,82917,,,,,82917,6-3 3-0 ret.,
+1019973,2026-12-02 18:05:21,W35 Boca Raton,17410,Challenger,wta,terre battue,4,Kira Matushkina,64629,Kristina Voznyak,26791,,,,,26791,2-6 7-6(7) 4-1 ret.,152
+1025783,2026-12-06 00:00:00,W50 Punta Cana,17424,Challenger,wta,terre battue,1,Laetitia Pulchartova,21103,Aleksandrina Artomenko,122512,,,,,21103,6-0 6-1,
+1025788,2026-12-06 00:00:00,W15 Lima,17435,ITF,wta,terre battue,2,Mariya Zharkikh,112351,Sarai Gabrielle Clarke,121255,,,,,112351,6-0 6-2,
+1025789,2026-12-06 00:00:00,W15 Lima,17435,ITF,wta,terre battue,2,Bianca Jolie Fernandez,27939,Sydney-Nicole Clarke,68862,,,,,27939,6-1 7-6(3),
+1025791,2026-12-06 00:00:00,W15 Lima,17435,ITF,wta,terre battue,2,Michela Montori Rodriguez,28915,Brunella Noriega Solis,73767,,,,,28915,6-0 6-0,
+1025792,2026-12-06 00:00:00,W15 Lima,17435,ITF,wta,terre battue,2,Ewa Duda,15208,Melissa Holmberg,45743,,,,,15208,6-0 6-0,
+1025793,2026-12-06 00:00:00,W15 Lima,17435,ITF,wta,terre battue,2,Natalia Fehr,31203,Leticia Yamila Rojas Vega,123130,,,,,31203,6-0 6-2,
+1025794,2026-12-06 00:00:00,W15 Lima,17435,ITF,wta,terre battue,2,Angela Portoman,77776,Guisella Insfran,91144,,,,,77776,6-0 6-1,
+1020812,2026-12-06 16:44:00,W50 Punta Cana,17424,Challenger,wta,terre battue,1,Kallista Liu,76196,Alexia Trasca,45383,,,,,76196,6-0 6-1,52
+1021063,2026-12-06 18:15:14,W50 Punta Cana,17424,Challenger,wta,terre battue,1,Julia Garcia,28234,Nalah Kaler,117335,,,,,28234,6-0 6-0,59
+1020810,2026-12-06 19:48:00,W50 Punta Cana,17424,Challenger,wta,terre battue,1,Ann Akasha Ceuca,63654,Rachael Phelan,79041,,,,,63654,6-2 6-3,101
+1025795,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Salma Djoubri,19138,Shelby Prince,24983,,,,,19138,6-0 6-1,
+1025797,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Irina Fetecau,11360,Amaliia Elizarova,106740,,,,,11360,6-3 6-1,
+1025798,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Xin Tong Wang,45823,Juliana Nicole Singeorzan,104950,,,,,45823,7-6(4) 5-7 10-8,
+1025799,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Diae El Jardi,18279,Juliette Nask,98757,,,,,18279,6-1 ret.,
+1025800,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Gabriella Price,28194,Diana Maria Ilie,40305,,,,,28194,6-4 6-3,
+1025801,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Kristina Voznyak,26791,Serafima Elizarova,106743,,,,,26791,6-2 6-1,
+1025803,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Dia Evtimova,162,Cristina Rovira,45755,,,,,162,6-2 6-3,
+1025805,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Kira Matushkina,64629,Lyla Middleton,79616,,,,,64629,6-2 6-3,
+1025806,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Kolie Allen,20817,Qavia Lopez,30859,,,,,20817,6-3 2-6 10-8,
+1025807,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Mao Mushika,41146,Mirabelle Tahiri,74933,,,,,41146,6-3 6-3,
+1025808,2026-12-07 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,1,Summer Yardley,18421,Olivia Dorner,73123,,,,,73123,6-4 4-0 ret.,
+1025809,2026-12-07 00:00:00,W15 Lima,17435,ITF,wta,terre battue,2,Gabrielle Leslie,108307,Stephanie Pumar,122615,,,,,108307,6-3 4-6 17-15,
+1020908,2026-12-06 22:02:00,W50 Punta Cana,17424,Challenger,wta,terre battue,1,Barbara Gatica,14289,Jenna Dean,24713,,,,,14289,6-2 6-2,68
+1020785,2026-12-07 02:54:00,W50 Punta Cana,17424,Challenger,wta,terre battue,1,Kate Sharabura,98412,Rebeca Pereira,14533,,,,,98412,7-5 3-0 ret.,76
+1020816,2026-12-07 02:54:00,W50 Punta Cana,17424,Challenger,wta,terre battue,1,Thaisa Grana Pedretti,15675,Freya Peet,69219,,,,,15675,6-3 6-3,91
+1021170,2026-12-07 15:50:00,W50 Punta Cana,17424,Challenger,wta,terre battue,3,Ann Akasha Ceuca,63654,Luisa Meyer Auf Der Heide,29411,,,,,63654,7-5 1-6 6-2,153
+1021172,2026-12-07 16:05:00,W50 Punta Cana,17424,Challenger,wta,terre battue,3,Barbara Gatica,14289,Baotong Xu,118227,,,,,14289,6-1 6-3,74
+1021411,2026-12-07 16:06:13,W15 Lima,17435,ITF,wta,terre battue,3,Mariya Zharkikh,112351,Florencia Mardones,122590,,,,,112351,7-5 7-6(10),166
+1021426,2026-12-07 17:03:13,W15 Mogi das Cruzes,17437,ITF,wta,terre battue,1,Ana Larah Benjamim Camargo,122911,Laura Goncalves Portela Borges,89350,,,,,122911,6-2 6-2,72
+1021444,2026-12-07 17:49:13,W15 Lima,17435,ITF,wta,terre battue,3,Micaela Pestana Gonzales,107794,Andrea Ocampo,82273,,,,,107794,0-6 7-6(6) 12-10,132
+1021190,2026-12-07 19:05:00,W50 Punta Cana,17424,Challenger,wta,terre battue,3,Thaisa Grana Pedretti,15675,Angelina Wirges,20227,,,,,15675,6-4 6-2,102
+1021174,2026-12-07 20:10:00,W50 Punta Cana,17424,Challenger,wta,terre battue,3,Julia Garcia,28234,Mckenna Schaefbauer,40070,,,,,28234,6-1 6-3,79
+1021178,2026-12-07 20:16:00,W15 Lima,17435,ITF,wta,terre battue,3,Tania Sfilio,38442,Blanca Figueroa Carrasco,108105,,,,,38442,4-6 6-1 13-11,132
+1022251,2026-12-08 00:00:00,La Paz 1 Challenger,17423,Challenger,atp,terre battue,4,Nicolas Jarry,3315,Felipe De Dios,38808,,,,,38808,0-0 ret.,
+1025120,2026-12-08 00:00:00,M15 Monastir,17426,ITF,atp,dur,3,Martin Riu,92781,Finn Reilly,96078,,,,,92781,6-4 4-6 10-6,
+1021173,2026-12-07 21:05:00,W50 Punta Cana,17424,Challenger,wta,terre battue,3,Kairrie Fu,122504,Kate Sharabura,98412,,,,,122504,7-6(5) 6-4,128
+1021179,2026-12-07 21:33:00,W15 Lima,17435,ITF,wta,terre battue,3,Michela Montori Rodriguez,28915,Ewa Duda,15208,,,,,28915,6-2 6-3,88
+1021180,2026-12-07 22:02:00,W15 Lima,17435,ITF,wta,terre battue,3,Angela Portoman,77776,Daphne Belen Marquez,70750,,,,,77776,2-6 6-3 10-6,28
+1021689,2026-12-08 14:16:13,W15 Mogi das Cruzes,17437,ITF,wta,terre battue,4,Miriana Tona,13940,Manuela Maia Citolino,119003,,,,,13940,6-0 6-0,50
+1021750,2026-12-08 15:24:13,W15 Mogi das Cruzes,17437,ITF,wta,terre battue,4,Mariana Soares,79877,Julia Castellanos Alem,119189,,,,,79877,7-6(3) 6-0,93
+1021536,2026-12-08 17:42:00,W35 Weston,17438,Challenger,wta,terre battue,3,Gabriella Price,28194,Kristina Voznyak,26791,,,,,28194,6-2 6-7(4) 10-8,137
+1021491,2026-12-08 18:05:00,W15 Lima,17435,ITF,wta,terre battue,4,Fernanda Rain Contreras,34820,Kennedy Gibbs,83594,,,,,34820,6-3 6-4,116
+1025811,2026-12-09 00:00:00,W35 Weston,17438,Challenger,wta,terre battue,4,Gabriella Price,28194,Olivia Dorner,73123,,,,,28194,6-1 6-1,
+1021902,2026-12-09 18:18:00,W15 Lima,17435,ITF,wta,terre battue,4,Ava Catanzarite,55767,Tania Sfilio,38442,,,,,55767,6-3 6-0,104
+1022275,2026-12-10 15:05:21,W15 Lima,17435,ITF,wta,terre battue,5,Ava Rodriguez,92840,Demi Tran,28034,,,,,92840,7-5 6-3,120
+1022273,2026-12-10 19:05:00,W15 Lima,17435,ITF,wta,terre battue,5,Yuliana Lizarazo,1306,Victoria Rodriguez,3531,,,,,3531,4-6 5-0 ret.,105
+1022348,2026-12-11 17:39:00,W15 Lima,17435,ITF,wta,terre battue,9,Luciana Moyano,38952,Aya El Aouni,35924,,,,,35924,6-1 2-0 ret.,69
+1025813,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Fernanda Rain Contreras,34820,Aashiyana Pallath,79758,,,,,34820,6-0 6-1,
+1025814,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Mariya Zharkikh,112351,Ariadna Perez Lerchundi,113162,,,,,112351,6-2 6-0,
+1025815,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Ananya Pallath Hooli,85101,Maria Fernanda Poma Coronado,107803,,,,,85101,6-4 6-4,
+1025816,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Ireland O'Brien,105731,Sarai Gabrielle Clarke,121255,,,,,105731,6-2 6-0,
+1025817,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Sydney-Nicole Clarke,68862,Leticia Yamila Rojas Vega,123130,,,,,68862,6-2 6-2,
+1025819,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Bianca Jolie Fernandez,27939,Tania Sfilio,38442,,,,,27939,6-2 2-0 ret.,
+1025820,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Daianne Hayashida,26117,Giuliana Cunza,73847,,,,,26117,6-0 6-1,
+1025821,2026-12-13 00:00:00,W35 Lima,17456,Challenger,wta,terre battue,2,Michela Montori Rodriguez,28915,Celina Chiara Camarda,89976,,,,,28915,3-0 ret.,
+1022849,2026-12-13 18:44:13,W50 Punta Cana,17450,Challenger,wta,terre battue,1,Angelina Wirges,20227,Aleksandrina Artomenko,122512,,,,,20227,6-1 6-2,73
+1025121,2026-12-14 00:00:00,M25 Punta Cana,17455,ITF,atp,terre battue,3,Renaud Lefevre,55730,Teo Pillani,92042,,,,,55730,6-2 6-4,
+1025824,2026-12-14 00:00:00,W15 Antalya,17460,ITF,wta,terre battue,2,Stefanie Auer,33719,Astrid Joha-Bilic,82925,,,,,33719,3-0 ret.,
+1022697,2026-12-13 21:16:00,W50 Punta Cana,17450,Challenger,wta,terre battue,1,Amanda Carolina Nava Elkin,28485,Elizaveta Rozhkova,86412,,,,,28485,6-2 6-3,83
+1022689,2026-12-13 22:41:00,W50 Punta Cana,17450,Challenger,wta,terre battue,1,Kairrie Fu,122504,Baotong Xu,118227,,,,,122504,6-3 7-6(0),121
+1022694,2026-12-14 02:33:00,W50 Punta Cana,17450,Challenger,wta,terre battue,1,Kate Sharabura,98412,Prisha Vyas,59333,,,,,98412,6-0 1-0 ret.,50
+1023014,2026-12-14 12:48:13,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,1,Giulia Gomes Ferreira,80306,Isis Albino,122912,,,,,80306,6-1 6-0,73
+1023019,2026-12-14 13:28:12,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,1,Lauren Yuna Shibata,107219,Bruna Melato,48372,,,,,107219,6-1 1-6 10-6,103
+1023006,2026-12-14 16:36:00,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,1,Kauany Rodrigues,121667,Luisa Cerveira De Carvalho,121948,,,,,121667,6-1 6-2,94
+1022915,2026-12-14 16:44:00,W50 Punta Cana,17450,Challenger,wta,terre battue,3,Kallista Liu,76196,Kate Sharabura,98412,,,,,76196,6-3 6-0,89
+1022916,2026-12-14 17:36:00,W50 Punta Cana,17450,Challenger,wta,terre battue,3,Ema Burgic,14062,Victoria Gomez,34334,,,,,14062,6-3 6-4,114
+1022919,2026-12-14 17:39:00,W50 Punta Cana,17450,Challenger,wta,terre battue,3,Luisa Meyer Auf Der Heide,29411,Jenna Dean,24713,,,,,29411,6-0 2-0 ret.,39
+1023021,2026-12-14 18:00:00,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,1,Julia Tolentino Santos,123145,Laura Goncalves Portela Borges,89350,,,,,123145,6-0 6-0,57
+1023005,2026-12-14 18:07:00,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,1,Vitoria Zuccon,100616,Ana Larah Benjamim Camargo,122911,,,,,100616,6-2 2-6 10-8,
+1022922,2026-12-14 18:20:00,W50 Punta Cana,17450,Challenger,wta,terre battue,3,Angelina Wirges,20227,Maria Berlanga Bandera,25873,,,,,20227,6-4 6-2,82
+1022937,2026-12-14 18:47:00,W35 Lima,17456,Challenger,wta,terre battue,3,Sydney-Nicole Clarke,68862,Camila Pena Ricaurte,123139,,,,,68862,7-6(2) 5-7 10-8,161
+1022917,2026-12-14 19:40:00,W50 Punta Cana,17450,Challenger,wta,terre battue,3,Julia Garcia,28234,Rebeca Pereira,14533,,,,,28234,6-3 6-3,105
+1022924,2026-12-14 19:42:00,W35 Lima,17456,Challenger,wta,terre battue,3,Fernanda Rain Contreras,34820,Natalia Fehr,31203,,,,,34820,6-2 6-2,93
+1022926,2026-12-14 19:54:00,W35 Lima,17456,Challenger,wta,terre battue,3,Bianca Jolie Fernandez,27939,Daianne Hayashida,26117,,,,,27939,6-2 1-6 10-5,116
+1022925,2026-12-14 21:28:00,W35 Lima,17456,Challenger,wta,terre battue,3,Mariya Zharkikh,112351,Daphne Belen Marquez,70750,,,,,112351,6-0 6-1,77
+1022942,2026-12-14 21:40:00,Blumenau Challenger,17448,Challenger,atp,terre battue,3,Francisco Fontes Damorim,94090,Vitor Costa Goncalves,67076,1.467,2.520,1.502,2.450,94090,6-2 6-0,
+1023228,2026-12-15 16:39:00,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,4,Bianca Mendonca Bernardes,49339,Isadora Sigrist,97977,,,,,49339,3-6 6-2 6-3,121
+1023231,2026-12-15 17:34:00,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,4,Ana Victoria Gobbi Monllau,91586,Julia Carvalho Farias Lima,83330,,,,,91586,6-4 6-1,
+1025826,2026-12-16 00:00:00,W15 Antalya,17460,ITF,wta,terre battue,3,Ekaterina Agureeva,81297,Theresa Stabauer,101682,,,,,81297,6-3 7-5,
+1025827,2026-12-18 00:00:00,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,9,Ana Candiotto,35015,Leticia Garcia Vidal,52108,,,,,35015,6-4 7-5,
+1023934,2026-12-18 18:52:00,W15 Mogi das Cruzes,17458,ITF,wta,terre battue,9,Miriana Tona,13940,Valentina Mediorreal Arias,61487,,,,,13940,7-6(5) 6-2,100
+1025828,2026-12-21 00:00:00,W15 Antalya,17463,ITF,wta,terre battue,2,Patricia Maria Tig,8544,Sabina Shaydullina,14061,,,,,8544,6-1 6-0,
+1025829,2026-12-21 00:00:00,W15 Antalya,17463,ITF,wta,terre battue,2,Yevheniia Zelenska,98075,Sofia Tikus,102395,,,,,98075,6-0 6-7(2) 10-6,
+1025830,2026-12-21 00:00:00,W15 Antalya,17463,ITF,wta,terre battue,2,Nehir Dogan,62152,Alisa Kazimirova,123317,,,,,62152,6-2 7-6(5),
+1025833,2026-12-21 00:00:00,W15 Monastir,17465,ITF,wta,dur,2,Sana Garakani,29962,Nadine Hamrouni,83463,,,,,29962,3-0 ret.,
+1025834,2026-12-21 00:00:00,W15 Monastir,17465,ITF,wta,dur,2,Mathilde Ngijol-Carre,40884,Emna Mathlouthi,115245,,,,,40884,6-4 6-0,
+1025835,2026-12-21 00:00:00,W15 Antalya,17463,ITF,wta,terre battue,2,Mariam Karadzhaeva,39014,Nina Kuptsova,106671,,,,,39014,6-2 6-1,
+1025838,2026-12-22 00:00:00,W15 Monastir,17465,ITF,wta,dur,3,Marija Semenistaja,34699,Meriem Makhlouf,43457,,,,,34699,6-2 6-1,
